@@ -67,7 +67,7 @@ export default async function Home() {
           </h1>
           <p className="m-0 max-w-[34ch] text-[clamp(18px,2.4vw,21px)] leading-[1.45]">
             Family bakery and café on the Dorfplatz since 1961. Everything on the counter is baked here, starting at
-            four every mornig.
+            four every morning.
           </p>
         </div>
 
