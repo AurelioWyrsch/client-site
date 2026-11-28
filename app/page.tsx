@@ -58,7 +58,7 @@ export default async function Home() {
 
   return (
     <>
-      <section className="mx-auto grid max-w-[1240px] grid-cols-1 items-start gap-x-12 gap-y-6 px-[clamp(16px,4vw,32px)] pt-[clamp(24px,6vw,56px)] pb-[clamp(48px,7vw,72px)] [grid-template-areas:'title'_'receipt'_'window'] min-[821px]:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] min-[821px]:gap-y-8 min-[821px]:[grid-template-areas:'title_receipt'_'window_receipt']">
+      <section className="mx-auto grid max-w-[1240px] grid-cols-1 items-start gap-x-12 gap-y-6 px-[clamp(16px,4vw,32px)] pt-[clamp(24px,6vw,56px)] pb-[clamp(48px,7vw,72px)] [grid-template-areas:'title'_'receipt'_'window'] min-[821px]:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] min-[821px]:gap-y-8 min-[821px]:[grid-template-areas:'receipt_title'_'receipt_window']">
         <div className="flex min-w-0 flex-col gap-4 min-[821px]:gap-5 [grid-area:title]">
           <h1 className="m-0 font-display text-[clamp(40px,10.5vw,96px)] leading-[0.92] font-bold tracking-[-0.02em] uppercase">
             Bäckerei
