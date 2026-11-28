@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T14:00:41+00:00",
+  "title": "Design System: Bäckerei Sonnenberg",
+  "extensions": {
+    "colorMeta": {
+      "kraft": {
+        "role": "neutral",
+        "displayName": "Kraft Brown",
+        "canonical": "oklch(73.1% 0.085 73)",
+        "tonalRamp": [
+          "oklch(15% 0.039 73)",
+          "oklch(26% 0.052 73)",
+          "oklch(38% 0.065 73)",
+          "oklch(49% 0.078 73)",
+          "oklch(61% 0.078 73)",
+          "oklch(72% 0.065 73)",
+          "oklch(84% 0.052 73)",
+          "oklch(95% 0.039 73)"
+        ]
+      },
+      "kraft-deep": {
+        "role": "neutral",
+        "displayName": "Deep Kraft",
+        "canonical": "oklch(66.2% 0.087 72)",
+        "tonalRamp": [
+          "oklch(15% 0.039 72)",
+          "oklch(26% 0.053 72)",
+          "oklch(38% 0.066 72)",
+          "oklch(49% 0.080 72)",
+          "oklch(61% 0.080 72)",
+          "oklch(72% 0.066 72)",
+          "oklch(84% 0.053 72)",
+          "oklch(95% 0.039 72)"
+        ]
+      },
+      "seam": {
+        "role": "neutral",
+        "displayName": "Seam Brown",
+        "canonical": "oklch(54.7% 0.069 72)",
+        "tonalRamp": [
+          "oklch(15% 0.031 72)",
+          "oklch(26% 0.042 72)",
+          "oklch(38% 0.053 72)",
+          "oklch(49% 0.064 72)",
+          "oklch(61% 0.064 72)",
+          "oklch(72% 0.053 72)",
+          "oklch(84% 0.042 72)",
+          "oklch(95% 0.031 72)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Stamp Ink Brown",
+        "canonical": "oklch(24.5% 0.027 54)",
+        "tonalRamp": [
+          "oklch(15% 0.012 54)",
+          "oklch(26% 0.017 54)",
+          "oklch(38% 0.021 54)",
+          "oklch(49% 0.025 54)",
+          "oklch(61% 0.025 54)",
+          "oklch(72% 0.021 54)",
+          "oklch(84% 0.017 54)",
+          "oklch(95% 0.012 54)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Faded Ink",
+        "canonical": "oklch(41.0% 0.044 61)",
+        "tonalRamp": [
+          "oklch(15% 0.020 61)",
+          "oklch(26% 0.027 61)",
+          "oklch(38% 0.033 61)",
+          "oklch(49% 0.040 61)",
+          "oklch(61% 0.040 61)",
+          "oklch(72% 0.033 61)",
+          "oklch(84% 0.027 61)",
+          "oklch(95% 0.020 61)"
+        ]
+      },
+      "stamp": {
+        "role": "secondary",
+        "displayName": "Stamp Red",
+        "canonical": "oklch(44.1% 0.137 30)",
+        "tonalRamp": [
+          "oklch(15% 0.062 30)",
+          "oklch(26% 0.084 30)",
+          "oklch(38% 0.105 30)",
+          "oklch(49% 0.126 30)",
+          "oklch(61% 0.126 30)",
+          "oklch(72% 0.105 30)",
+          "oklch(84% 0.084 30)",
+          "oklch(95% 0.062 30)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Bag Paper",
+        "canonical": "oklch(95.4% 0.018 81)",
+        "tonalRamp": [
+          "oklch(15% 0.018 81)",
+          "oklch(26% 0.018 81)",
+          "oklch(38% 0.018 81)",
+          "oklch(49% 0.018 81)",
+          "oklch(61% 0.018 81)",
+          "oklch(72% 0.018 81)",
+          "oklch(84% 0.018 81)",
+          "oklch(95% 0.018 81)"
+        ]
+      },
+      "leader": {
+        "role": "neutral",
+        "displayName": "Leader Grey-Brown",
+        "canonical": "oklch(63.3% 0.049 74)",
+        "tonalRamp": [
+          "oklch(15% 0.022 74)",
+          "oklch(26% 0.030 74)",
+          "oklch(38% 0.038 74)",
+          "oklch(49% 0.045 74)",
+          "oklch(61% 0.045 74)",
+          "oklch(72% 0.038 74)",
+          "oklch(84% 0.030 74)",
+          "oklch(95% 0.022 74)"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Flour Cream",
+        "canonical": "oklch(89.9% 0.031 80)",
+        "tonalRamp": [
+          "oklch(15% 0.014 80)",
+          "oklch(26% 0.019 80)",
+          "oklch(38% 0.024 80)",
+          "oklch(49% 0.029 80)",
+          "oklch(61% 0.029 80)",
+          "oklch(72% 0.024 80)",
+          "oklch(84% 0.019 80)",
+          "oklch(95% 0.014 80)"
+        ]
+      },
+      "cream-soft": {
+        "role": "neutral",
+        "displayName": "Dusty Cream",
+        "canonical": "oklch(80.0% 0.042 78)",
+        "tonalRamp": [
+          "oklch(15% 0.019 78)",
+          "oklch(26% 0.026 78)",
+          "oklch(38% 0.032 78)",
+          "oklch(49% 0.039 78)",
+          "oklch(61% 0.039 78)",
+          "oklch(72% 0.032 78)",
+          "oklch(84% 0.026 78)",
+          "oklch(95% 0.019 78)"
+        ]
+      },
+      "illo-orange": {
+        "role": "illustration",
+        "displayName": "Oven Orange",
+        "canonical": "oklch(68.2% 0.211 38)",
+        "tonalRamp": [
+          "oklch(15% 0.096 38)",
+          "oklch(26% 0.129 38)",
+          "oklch(38% 0.161 38)",
+          "oklch(49% 0.194 38)",
+          "oklch(61% 0.194 38)",
+          "oklch(72% 0.161 38)",
+          "oklch(84% 0.129 38)",
+          "oklch(95% 0.096 38)"
+        ]
+      },
+      "illo-forest": {
+        "role": "illustration",
+        "displayName": "Forest Green",
+        "canonical": "oklch(38.1% 0.060 177)",
+        "tonalRamp": [
+          "oklch(15% 0.027 177)",
+          "oklch(26% 0.037 177)",
+          "oklch(38% 0.046 177)",
+          "oklch(49% 0.056 177)",
+          "oklch(61% 0.056 177)",
+          "oklch(72% 0.046 177)",
+          "oklch(84% 0.037 177)",
+          "oklch(95% 0.027 177)"
+        ]
+      },
+      "illo-mustard": {
+        "role": "illustration",
+        "displayName": "Mustard",
+        "canonical": "oklch(74.9% 0.142 76)",
+        "tonalRamp": [
+          "oklch(15% 0.064 76)",
+          "oklch(26% 0.087 76)",
+          "oklch(38% 0.109 76)",
+          "oklch(49% 0.131 76)",
+          "oklch(61% 0.131 76)",
+          "oklch(72% 0.109 76)",
+          "oklch(84% 0.087 76)",
+          "oklch(95% 0.064 76)"
+        ]
+      },
+      "illo-mustard-light": {
+        "role": "illustration",
+        "displayName": "Light Mustard",
+        "canonical": "oklch(85.3% 0.134 87)",
+        "tonalRamp": [
+          "oklch(15% 0.061 87)",
+          "oklch(26% 0.082 87)",
+          "oklch(38% 0.103 87)",
+          "oklch(49% 0.124 87)",
+          "oklch(61% 0.124 87)",
+          "oklch(72% 0.103 87)",
+          "oklch(84% 0.082 87)",
+          "oklch(95% 0.061 87)"
+        ]
+      },
+      "illo-cobalt": {
+        "role": "illustration",
+        "displayName": "Cobalt",
+        "canonical": "oklch(45.0% 0.210 269)",
+        "tonalRamp": [
+          "oklch(15% 0.095 269)",
+          "oklch(26% 0.128 269)",
+          "oklch(38% 0.161 269)",
+          "oklch(49% 0.193 269)",
+          "oklch(61% 0.193 269)",
+          "oklch(72% 0.161 269)",
+          "oklch(84% 0.128 269)",
+          "oklch(95% 0.095 269)"
+        ]
+      },
+      "illo-cream": {
+        "role": "illustration",
+        "displayName": "Scene Cream",
+        "canonical": "oklch(94.5% 0.031 86)",
+        "tonalRamp": [
+          "oklch(15% 0.014 86)",
+          "oklch(26% 0.019 86)",
+          "oklch(38% 0.024 86)",
+          "oklch(49% 0.029 86)",
+          "oklch(61% 0.029 86)",
+          "oklch(72% 0.024 86)",
+          "oklch(84% 0.019 86)",
+          "oklch(95% 0.014 86)"
+        ]
+      },
+      "illo-shadow": {
+        "role": "illustration",
+        "displayName": "Shadow Black",
+        "canonical": "oklch(19.1% 0.000 90)",
+        "tonalRamp": [
+          "oklch(15% 0.000 90)",
+          "oklch(26% 0.000 90)",
+          "oklch(38% 0.000 90)",
+          "oklch(49% 0.000 90)",
+          "oklch(61% 0.000 90)",
+          "oklch(72% 0.000 90)",
+          "oklch(84% 0.000 90)",
+          "oklch(95% 0.000 90)"
+        ]
+      },
+      "illo-sky": {
+        "role": "illustration",
+        "displayName": "Window Sky",
+        "canonical": "oklch(89.3% 0.043 227)",
+        "tonalRamp": [
+          "oklch(15% 0.019 227)",
+          "oklch(26% 0.026 227)",
+          "oklch(38% 0.033 227)",
+          "oklch(49% 0.040 227)",
+          "oklch(61% 0.040 227)",
+          "oklch(72% 0.033 227)",
+          "oklch(84% 0.026 227)",
+          "oklch(95% 0.019 227)"
+        ]
+      },
+      "bake-golden": {
+        "role": "illustration",
+        "displayName": "Golden Bake",
+        "canonical": "oklch(73.4% 0.146 69)",
+        "tonalRamp": [
+          "oklch(15% 0.066 69)",
+          "oklch(26% 0.089 69)",
+          "oklch(38% 0.112 69)",
+          "oklch(49% 0.135 69)",
+          "oklch(61% 0.135 69)",
+          "oklch(72% 0.112 69)",
+          "oklch(84% 0.089 69)",
+          "oklch(95% 0.066 69)"
+        ]
+      },
+      "bake-crust": {
+        "role": "illustration",
+        "displayName": "Crust Brown",
+        "canonical": "oklch(64.0% 0.141 60)",
+        "tonalRamp": [
+          "oklch(15% 0.064 60)",
+          "oklch(26% 0.086 60)",
+          "oklch(38% 0.108 60)",
+          "oklch(49% 0.130 60)",
+          "oklch(61% 0.130 60)",
+          "oklch(72% 0.108 60)",
+          "oklch(84% 0.086 60)",
+          "oklch(95% 0.064 60)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The bakery name on the home page, two lines, uppercase."
+      },
+      "display-page": {
+        "displayName": "Display, page",
+        "purpose": "The single h1 of each inner page, uppercase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Home section headings, uppercase."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Today's opening hours on the receipt, tabular figures."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Paper panel headings on a 3px ink rule, uppercase."
+      },
+      "stamp": {
+        "displayName": "Stamp",
+        "purpose": "The boxed Open now / Closed stamp only, uppercase."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Caption tags pinned to illustration frames."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The introductory line under a page title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and navigation (nav at 500)."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Button text, item names, prices and inline action links."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Notes, addresses, allergens; faded ink on paper."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tucked-receipt",
+        "value": "0 18px 40px -18px rgba(43,29,20,0.55)",
+        "purpose": "The home page receipt only; every other surface is flat."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-phone",
+        "value": "480px"
+      },
+      {
+        "name": "two-column",
+        "value": "821px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action on a paper surface, such as See the whole menu.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">See the whole menu</a>",
+      "css": ".ds-btn-primary { display: inline-block; font-family: var(--font-body, Karla, system-ui, sans-serif); font-size: 17px; font-weight: 700; background: var(--color-ink, #2b1d14); color: var(--color-paper, #f6efe3); padding: 14px 18px; border-radius: 6px; text-decoration: none; text-align: center; } .ds-btn-primary:hover { background: var(--color-stamp, #8f2b1f); color: var(--color-paper, #f6efe3); } .ds-btn-primary:focus-visible { outline: 3px solid var(--color-stamp, #8f2b1f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action beside the primary, such as Call to order.",
+      "html": "<a class=\"ds-btn-outline\" href=\"#\">Call to order</a>",
+      "css": ".ds-btn-outline { display: inline-block; font-family: var(--font-body, Karla, system-ui, sans-serif); font-size: 17px; font-weight: 700; background: transparent; color: var(--color-ink, #2b1d14); border: 2px solid var(--color-ink, #2b1d14); padding: 12px 16px; border-radius: 6px; text-decoration: none; text-align: center; } .ds-btn-outline:hover { border-color: var(--color-stamp, #8f2b1f); color: var(--color-stamp, #8f2b1f); } .ds-btn-outline:focus-visible { outline: 3px solid var(--color-stamp, #8f2b1f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Open Now Stamp",
+      "kind": "chip",
+      "refersTo": "stamp-open",
+      "description": "The single live state on the receipt; turns ink and reads Closed when the bakery is shut.",
+      "html": "<div class=\"ds-stamp-sheet\"><span class=\"ds-stamp\">Open now</span><span class=\"ds-stamp ds-stamp--closed\">Closed</span></div>",
+      "css": ".ds-stamp-sheet { display: flex; gap: 24px; align-items: center; background: var(--color-paper, #f6efe3); padding: 24px; } .ds-stamp { display: inline-block; transform: rotate(-4deg); font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: 26px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-stamp, #8f2b1f); border: 3px solid var(--color-stamp, #8f2b1f); border-radius: 6px; padding: 4px 12px; } .ds-stamp--closed { color: var(--color-ink, #2b1d14); border-color: var(--color-ink, #2b1d14); }"
+    },
+    {
+      "name": "Receipt",
+      "kind": "card",
+      "refersTo": "receipt",
+      "description": "The home page's today card: stamp, today's hours in large numerals, a dashed divider and the fresh-today price list.",
+      "html": "<aside class=\"ds-receipt\"><span class=\"ds-receipt-stamp\">Open now</span><p class=\"ds-receipt-hours\">07:00–16:00</p><p class=\"ds-receipt-other\">Mon–Fri 06:30–18:30 · Sunday 07:30–12:00</p><div class=\"ds-receipt-rule\"><h2 class=\"ds-receipt-title\">Fresh today</h2><div class=\"ds-price\"><span>Butter Gipfeli</span><span class=\"ds-price-leader\"></span><b>1.80</b></div></div></aside>",
+      "css": ".ds-receipt { background: var(--color-paper, #f6efe3); color: var(--color-ink, #2b1d14); border-radius: 4px; padding: clamp(20px, 5vw, 32px); box-shadow: 0 18px 40px -18px rgba(43,29,20,0.55); max-width: 380px; font-family: var(--font-body, Karla, system-ui, sans-serif); font-size: 17px; line-height: 1.55; } .ds-receipt-stamp { display: inline-block; transform: rotate(-4deg); font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: 26px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-stamp, #8f2b1f); border: 3px solid var(--color-stamp, #8f2b1f); border-radius: 6px; padding: 4px 12px; } .ds-receipt-hours { margin: 16px 0 0; font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: clamp(40px, 11vw, 58px); font-weight: 700; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; } .ds-receipt-other { margin: 6px 0 0; color: var(--color-ink-soft, #5c4532); font-variant-numeric: tabular-nums; } .ds-receipt-rule { border-top: 2px dashed var(--color-leader, #9c8669); margin-top: 16px; padding-top: 18px; } .ds-receipt-title { margin: 0 0 12px; font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: 22px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; } .ds-price { display: flex; align-items: baseline; gap: 8px; } .ds-price-leader { flex: 1; border-bottom: 2px dotted var(--color-leader, #9c8669); } .ds-price b { font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Paper Panel with Price Rows",
+      "kind": "card",
+      "refersTo": "paper-panel",
+      "description": "A flat paper sheet on kraft: slab title on a 3px ink rule, intro in faded ink, price rows with dotted leaders and allergens as text.",
+      "html": "<section class=\"ds-panel\"><h2 class=\"ds-panel-title\">Bread</h2><p class=\"ds-panel-intro\">Baked every morning from four.</p><div class=\"ds-row\"><span class=\"ds-row-name\">Butterzopf, 500 g</span><span class=\"ds-row-leader\"></span><span class=\"ds-row-price\">6.40</span></div><p class=\"ds-row-note\">Braided butter bread, the Sunday classic</p><p class=\"ds-row-allergens\">Contains: gluten, milk, egg</p></section>",
+      "css": ".ds-panel { background: var(--color-paper, #f6efe3); color: var(--color-ink, #2b1d14); border-radius: 4px; padding: clamp(20px, 4vw, 32px); max-width: 420px; font-family: var(--font-body, Karla, system-ui, sans-serif); font-size: 17px; line-height: 1.55; } .ds-panel-title { margin: 0; font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: 28px; font-weight: 700; text-transform: uppercase; border-bottom: 3px solid var(--color-ink, #2b1d14); padding-bottom: 6px; } .ds-panel-intro { margin: 12px 0 20px; font-size: 15px; color: var(--color-ink-soft, #5c4532); } .ds-row { display: flex; align-items: baseline; gap: 8px; font-weight: 700; } .ds-row-leader { flex: 1; border-bottom: 2px dotted var(--color-leader, #9c8669); } .ds-row-price { font-variant-numeric: tabular-nums; } .ds-row-note { margin: 0; font-size: 15px; } .ds-row-allergens { margin: 0; font-size: 14px; color: var(--color-ink-soft, #5c4532); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Seal and stamped name, Karla links on kraft over a dashed seam, current page bold and underlined, phone chip at the end.",
+      "html": "<header class=\"ds-header\"><a class=\"ds-brand\" href=\"#\"><svg viewBox=\"0 0 120 120\" aria-hidden=\"true\" width=\"40\" height=\"40\"><circle cx=\"60\" cy=\"60\" r=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"58\" r=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\"/><path d=\"M24 86 L48 56 L60 70 L74 50 L96 86 Z\" fill=\"currentColor\"/></svg><span>Bäckerei Sonnenberg</span></a><nav><a href=\"#\" aria-current=\"page\" class=\"ds-nav-link\">Menu</a><a href=\"#\" class=\"ds-nav-link\">About us</a><a href=\"#\" class=\"ds-nav-link\">FAQ</a><a href=\"#\" class=\"ds-nav-link\">Contact</a></nav><a class=\"ds-phone\" href=\"#\">044 123 45 67</a></header>",
+      "css": ".ds-header { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 32px; background: var(--color-kraft, #c9a06b); color: var(--color-ink, #2b1d14); border-bottom: 2px dashed var(--color-seam, #8a6a42); padding: 12px 24px; font-family: var(--font-body, Karla, system-ui, sans-serif); font-size: 17px; } .ds-brand { display: flex; align-items: center; gap: 10px; margin-right: auto; color: inherit; text-decoration: none; font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: 22px; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; } .ds-header nav { display: flex; flex-wrap: wrap; gap: 0 28px; } .ds-nav-link { padding: 10px 0; color: var(--color-ink, #2b1d14); font-weight: 500; text-decoration: none; text-underline-offset: 3px; } .ds-nav-link:hover { text-decoration: underline; } .ds-nav-link[aria-current=\"page\"] { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; } .ds-phone { color: var(--color-ink, #2b1d14); border: 2px solid var(--color-ink, #2b1d14); border-radius: 6px; padding: 8px 14px; font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; text-decoration: none; white-space: nowrap; } .ds-phone:hover { border-color: var(--color-stamp, #8f2b1f); } .ds-header a:focus-visible { outline: 3px solid var(--color-stamp, #8f2b1f); outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Illustration Window",
+      "kind": "custom",
+      "refersTo": "window-frame",
+      "description": "The bag's cellophane window: 3px ink frame, deep-kraft mat, a flat illustration on a plain colour field, and a rotated paper caption tag.",
+      "html": "<figure class=\"ds-window\"><div class=\"ds-window-frame\"><div class=\"ds-window-field\"><svg viewBox=\"0 0 600 240\" preserveAspectRatio=\"xMidYMid slice\" role=\"img\" aria-label=\"A braided Zopf on a cream board\"><rect x=\"0\" y=\"206\" width=\"600\" height=\"6\" fill=\"#f6ecd6\"/><rect x=\"56\" y=\"176\" width=\"488\" height=\"18\" rx=\"7\" fill=\"#f6ecd6\"/><polygon points=\"80,194 170,194 80,212\" fill=\"#141414\"/><ellipse cx=\"200\" cy=\"142\" rx=\"38\" ry=\"27\" fill=\"#e3962b\" transform=\"rotate(-25 200 142)\"/><ellipse cx=\"244\" cy=\"142\" rx=\"38\" ry=\"27\" fill=\"#c9741c\" transform=\"rotate(25 244 142)\"/><ellipse cx=\"288\" cy=\"142\" rx=\"38\" ry=\"27\" fill=\"#e3962b\" transform=\"rotate(-25 288 142)\"/><ellipse cx=\"332\" cy=\"142\" rx=\"38\" ry=\"27\" fill=\"#c9741c\" transform=\"rotate(25 332 142)\"/><ellipse cx=\"376\" cy=\"142\" rx=\"38\" ry=\"27\" fill=\"#e3962b\" transform=\"rotate(-25 376 142)\"/><g fill=\"none\" stroke=\"#f6ecd6\" stroke-width=\"3\" stroke-linecap=\"round\"><path d=\"M188 130 q9 -9 18 0\"/><path d=\"M276 130 q9 -9 18 0\"/><path d=\"M364 130 q9 -9 18 0\"/></g></svg></div></div><figcaption class=\"ds-window-tag\">Fresh Zopf every Sunday</figcaption></figure>",
+      "css": ".ds-window { position: relative; margin: 0 0 18px; max-width: 520px; } .ds-window-frame { border: 3px solid var(--color-ink, #2b1d14); border-radius: 22px; background: var(--color-kraft-deep, #b48a55); padding: 10px; } .ds-window-field { aspect-ratio: 16 / 10; overflow: hidden; border-radius: 14px; background: #f4c95d; } .ds-window-field svg { display: block; width: 100%; height: 100%; } .ds-window-tag { position: absolute; bottom: -18px; left: 28px; transform: rotate(-2deg); background: var(--color-paper, #f6efe3); color: var(--color-ink, #2b1d14); border: 2px solid var(--color-ink, #2b1d14); border-radius: 6px; padding: 6px 12px; font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: 16px; font-weight: 600; }"
+    },
+    {
+      "name": "Footer",
+      "kind": "custom",
+      "refersTo": "footer",
+      "description": "Ink ground with cream text: seal and name, opening hours, contact, links and the fictional-site note.",
+      "html": "<footer class=\"ds-footer\"><p class=\"ds-footer-name\">Bäckerei Sonnenberg</p><div><p class=\"ds-footer-h\">Opening hours</p><p>Mon–Fri 06:30–18:30<br>Saturday 07:00–16:00</p></div><nav><a href=\"#\">Menu</a><a href=\"#\">FAQ</a></nav><p class=\"ds-footer-note\">A fictional bakery: demo client site.</p></footer>",
+      "css": ".ds-footer { display: flex; flex-wrap: wrap; gap: 24px 64px; background: var(--color-ink, #2b1d14); color: var(--color-cream, #e9dcc7); padding: 40px 24px 32px; font-family: var(--font-body, Karla, system-ui, sans-serif); font-size: 17px; line-height: 1.55; font-variant-numeric: tabular-nums; } .ds-footer p { margin: 0; } .ds-footer-name { font-family: var(--font-display, \"Zilla Slab\", Rockwell, serif); font-size: 20px; font-weight: 700; text-transform: uppercase; } .ds-footer-h { font-weight: 700; margin-bottom: 6px !important; } .ds-footer nav { display: flex; flex-direction: column; } .ds-footer a { color: var(--color-cream, #e9dcc7); padding: 6px 0; text-underline-offset: 3px; } .ds-footer a:hover { color: var(--color-cream, #e9dcc7); } .ds-footer a:focus-visible { outline: 3px solid var(--color-stamp, #8f2b1f); outline-offset: 3px; } .ds-footer-note { flex: 1 1 100%; border-top: 1px solid var(--color-ink-soft, #5c4532); padding-top: 20px; font-size: 14px; color: var(--color-cream-soft, #cdbba0); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Baker's Paper Bag",
+    "overview": "**Creative North Star: \"The Baker's Paper Bag\"**\n\nThe whole site is the kraft bag a loaf goes home in. Brown kraft is the ground of every page. The facts a visitor came for (open now, until when, what's fresh, what it costs, the phone number) are stamped onto it in dark brown ink, as a baker marks a bag. Sheets of white bag paper are laid onto the kraft only where something has to be read like a receipt or a price list. One stamp red marks whatever is live right now, and nothing else.\n\nDensity is calm and factual: big slab-serif caps for names, headings and numbers, plain Karla for everything you read in sentences, dotted leaders running from each item to its price. Decoration comes from rubber-stamp marks (a round seal, boxed and slightly rotated labels, ruled headings, dashed seams) and from flat, bright illustrations seen through framed windows cut into the bag. The confirmed anti-reference is the bakery-site default: a full-bleed bread photo under a serif headline on cream, with the opening hours hidden in the footer. Here the hours sit in the first viewport.",
+    "keyCharacteristics": [
+      "Kraft ground (`kraft`) on every page; white bag paper (`paper`) only for receipts, price lists and reading panels.",
+      "Brown stamp ink (`ink`) for all text on kraft; one stamp red (`stamp`) for the single live state, on paper only.",
+      "Zilla Slab uppercase stamp caps for names, headings and numerals; Karla for running text, buttons and navigation.",
+      "Rubber-stamp marks: round seal, boxed rotated stamps and tags, 3px ink rules under headings, dotted price leaders, dashed seams.",
+      "Flat illustrations without outlines, each on its own plain colour field inside an ink-bordered frame.",
+      "Flat by default; the home page receipt is the one sheet that lifts off the bag."
+    ],
+    "rules": [
+      {
+        "name": "The One Red Stamp Rule",
+        "body": "Stamp red marks the single live state on a screen: \"Open now\" and today's row in the hours. When the bakery is closed the stamp turns ink. Red never decorates.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paper-Only Red Rule",
+        "body": "Red text and faded-ink text go on paper only. On kraft, text is ink, always (red is 3.4:1 and faded ink 3.7:1 on kraft). The current navigation item sits on kraft, so it is marked by weight and underline, not by red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Separate Paint Box Rule",
+        "body": "Illustration paints never leave the illustration frames; the interface uses only the kraft, ink, paper and stamp tokens.",
+        "section": "colors"
+      },
+      {
+        "name": "The Stamp Caps Rule",
+        "body": "Names, headings and numbers are Zilla Slab bold uppercase with -0.02em tracking at display sizes. Sentences, buttons and navigation are Karla. FAQ questions are the one slab exception set in sentence case, because they are read as sentences.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Every price, opening time, year and phone number is set with tabular figures so columns of numbers align like a till receipt.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Receipt Rule",
+        "body": "Only the receipt casts a shadow. Paper panels elsewhere lie flat on the kraft, and illustrations get their depth from black shadow wedges inside the picture, not from CSS shadows.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Cut and Stamped Rule",
+        "body": "A paper sheet without a border stays at 4px corners; once a shape has an ink border it is a stamp or a frame and takes a rounder corner from the scale.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** keep kraft (`kraft`) as the ground of every page and lay paper (`paper`) only where a receipt, price list or reading panel needs it.",
+      "**Do** use stamp red only for the live state (\"Open now\", today's hours row) and for hover and focus feedback; red text only on paper. The 3px red focus ring is non-text (3.4:1 on kraft clears 3:1) and may appear on any ground.",
+      "**Do** set every name, heading and number in Zilla Slab bold uppercase, and every sentence, button and nav item in Karla.",
+      "**Do** give every price, time, year and phone number tabular figures, and run prices off a 2px dotted leader.",
+      "**Do** put a 3px ink rule under each panel heading and frame every illustration in a 3px ink border.",
+      "**Do** build illustrations from flat fills on a single plain colour field, with black shadow wedges and cream squiggles drawn on top of fills."
+    ],
+    "donts": [
+      "**Don't** set red or faded-ink text on kraft; on kraft, text is ink.",
+      "**Don't** add a second red element that isn't the live state, and don't keep red on the stamp when the bakery is closed.",
+      "**Don't** use illustration paints (orange, forest, cobalt, mustard, sky) in UI chrome.",
+      "**Don't** outline illustration shapes or float squiggles in empty background.",
+      "**Don't** add shadows beyond the receipt; paper panels lie flat.",
+      "**Don't** fall back to the category default: a full-bleed bread photo under a serif headline on cream, with the hours hidden in the footer."
+    ]
+  }
+}

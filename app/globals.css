@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* The paper bag: kraft ground, brown stamp ink, one stamp red for the live state. */
+@theme {
+  --color-kraft: #c9a06b;
+  --color-kraft-deep: #b48a55;
+  --color-seam: #8a6a42;
+  --color-ink: #2b1d14;
+  --color-ink-soft: #5c4532;
+  --color-stamp: #8f2b1f;
+  --color-paper: #f6efe3;
+  --color-leader: #9c8669;
+  --color-cream: #e9dcc7;
+  --color-cream-soft: #cdbba0;
+
+  --font-display: var(--font-zilla), "Rockwell", serif;
+  --font-body: var(--font-karla), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--color-kraft);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+  }
+  a {
+    color: inherit;
+    text-underline-offset: 3px;
+  }
+  /* Hover thickens the underline; stamp red stays reserved for the live state on paper. */
+  a:hover {
+    text-decoration-thickness: 2px;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-stamp);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: var(--color-stamp);
+    color: var(--color-paper);
+  }
+}
