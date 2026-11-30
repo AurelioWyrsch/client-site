@@ -58,9 +58,10 @@ export default async function Home() {
 
   return (
     <>
+      <div className="bg-[#843713] text-[#FAB23C]">
       <section className="mx-auto grid max-w-[1240px] grid-cols-1 items-start gap-x-12 gap-y-6 px-[clamp(16px,4vw,32px)] pt-[clamp(24px,6vw,56px)] pb-[clamp(48px,7vw,72px)] [grid-template-areas:'title'_'receipt'_'window'] min-[821px]:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] min-[821px]:gap-y-8 min-[821px]:[grid-template-areas:'title_receipt'_'window_receipt']">
         <div className="flex min-w-0 flex-col gap-4 min-[821px]:gap-5 [grid-area:title]">
-          <h1 className="m-0 font-display text-[clamp(40px,10.5vw,96px)] leading-[0.92] font-bold tracking-[-0.02em] uppercase">
+          <h1 className="m-0 font-display text-[clamp(40px,10.5vw,96px)] text-[#FAAE34] leading-[0.92] font-bold tracking-[-0.02em] uppercase">
             Bäckerei
             <br />
             Sonnenberg
@@ -84,25 +85,25 @@ export default async function Home() {
 
         <aside
           aria-label="Today"
-          className="flex min-w-0 flex-col gap-4 rounded bg-paper min-[821px]:gap-5 p-[clamp(20px,5vw,32px)] shadow-[0_18px_40px_-18px_rgba(43,29,20,0.55)] [grid-area:receipt]"
+          className="flex min-w-0 flex-col gap-4 rounded bg-[#6B2215] text-[#FAB23C] min-[821px]:gap-5 p-[clamp(20px,5vw,32px)] shadow-[0_18px_40px_-18px_rgba(43,29,20,0.55)] [grid-area:receipt]"
         >
           <div className="flex flex-wrap items-center justify-between gap-3">
             {isOpen ? (
-              <span className="inline-block -rotate-[4deg] rounded-md border-[3px] border-stamp px-3 py-1 font-display text-[26px] font-bold tracking-[0.06em] text-stamp uppercase">
+              <span className="inline-block -rotate-[4deg] rounded-md border-[3px] border-[#FAAE34] px-3 py-1 font-display text-[26px] font-bold tracking-[0.06em] text-[#FAAE34] uppercase">
                 Open now
               </span>
             ) : (
-              <span className="inline-block -rotate-[4deg] rounded-md border-[3px] border-ink px-3 py-1 font-display text-[26px] font-bold tracking-[0.06em] uppercase">
+              <span className="inline-block -rotate-[4deg] rounded-md border-[3px] border-[#FAAE34] px-3 py-1 font-display text-[26px] font-bold tracking-[0.06em] text-[#FAAE34] uppercase">
                 Closed
               </span>
             )}
-            <span className="font-medium text-ink-soft">{dayName}</span>
+            <span className="font-medium text-[#FAB23C]">{dayName}</span>
           </div>
           <div>
             <p className="m-0 font-display text-[clamp(40px,11vw,58px)] leading-none font-bold tracking-[-0.02em] tabular-nums">
               {today ? today.hours : "Closed today"}
             </p>
-            <p className="m-0 mt-1.5 flex flex-wrap gap-x-3 text-ink-soft tabular-nums">
+            <p className="m-0 mt-1.5 flex flex-wrap gap-x-3 text-[#FAB23C] tabular-nums">
               {otherDays.map((row) => (
                 <span key={row.days} className="whitespace-nowrap">
                   {row.days} {row.hours}
@@ -110,10 +111,10 @@ export default async function Home() {
               ))}
             </p>
           </div>
-          <div className="border-t-2 border-dashed border-leader pt-[18px]">
+          <div className="border-t-2 border-dashed border-[#FAAE34]/50 pt-[18px]">
             <div className="mb-3 flex items-baseline justify-between gap-3">
-              <h2 className="m-0 font-display text-xl font-bold tracking-[0.04em] uppercase">Fresh today</h2>
-              <p className="m-0 text-sm text-ink-soft">Prices in CHF</p>
+              <h2 className="m-0 font-display text-xl font-bold tracking-[0.04em] text-[#FAAE34] uppercase">Fresh today</h2>
+              <p className="m-0 text-sm text-[#FAB23C]">Prices in CHF</p>
             </div>
             <ul className="m-0 flex list-none flex-col gap-2.5 p-0">
               {FRESH_TODAY.map((item) => (
@@ -126,22 +127,23 @@ export default async function Home() {
           <div className="flex flex-wrap gap-3">
             <Link
               href="/menu"
-              className="flex-[1_1_180px] rounded-md bg-ink px-[18px] py-3.5 text-center font-bold text-paper no-underline hover:bg-stamp hover:text-paper"
+              className="flex-[1_1_180px] rounded-md bg-[#FAAE34] px-[18px] py-3.5 text-center font-bold text-[#561C0F] no-underline hover:bg-[#FAB23C] hover:text-[#561C0F]"
             >
               See the whole menu
             </Link>
             <a
               href={PHONE_HREF}
-              className="flex-[1_1_160px] rounded-md border-2 border-ink px-4 py-3 text-center font-bold no-underline hover:border-stamp"
+              className="flex-[1_1_160px] rounded-md border-2 border-[#FAAE34] px-4 py-3 text-center font-bold text-[#FAAE34] no-underline hover:border-[#FAB23C]"
             >
               Call to order
             </a>
           </div>
-          <p className="m-0 text-[15px] text-ink-soft">
-            Dorfplatz 3, 6099 Sonnenberg · <Link href="/contact">Directions</Link>
+          <p className="m-0 text-[15px] text-[#FAB23C]">
+            Dorfplatz 3, 6099 Sonnenberg · <Link href="/contact" className="text-[#FAAE34]">Directions</Link>
           </p>
         </aside>
       </section>
+      </div>
 
       <section aria-labelledby="counter-title" className="bg-paper">
         <div className="mx-auto flex max-w-[1240px] flex-col gap-[clamp(28px,4vw,40px)] px-[clamp(16px,4vw,32px)] py-[clamp(48px,8vw,72px)]">
