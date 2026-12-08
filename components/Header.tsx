@@ -11,7 +11,7 @@ export function Header() {
         </nav>
         <Link
           href="/"
-          className="font-heading text-[clamp(21px,5vw,27px)] leading-none font-semibold tracking-[-0.01em] whitespace-nowrap no-underline min-[900px]:justify-self-center"
+          className="font-heading text-[clamp(23px,5.5vw,34px)] leading-none font-semibold tracking-[-0.01em] whitespace-nowrap no-underline min-[900px]:justify-self-center"
         >
           Bäckerei Sonnenberg
         </Link>
