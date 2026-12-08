@@ -67,7 +67,7 @@ export default async function Home() {
     <>
       <section aria-labelledby="home-title" className="relative isolate">
         <div className="absolute inset-x-0 top-0 -z-10 h-[clamp(460px,78vh,720px)] min-[1000px]:h-full">
-          <Photo alt="Butter Gipfeli on a baking tray, out of the oven at 5:30" src="/images/butter-gipfeli-tray.jpg" className="h-full" priority />
+          <Photo alt="Our shop front on the Dorfplatz" src="/images/shop-front.png" className="h-full" priority />
           <div aria-hidden="true" className="absolute inset-0 bg-linear-to-t from-karaka/90 via-karaka/40 to-karaka/0" />
           <div aria-hidden="true" className="absolute inset-0 bg-linear-to-r from-karaka/45 to-karaka/0 to-60%" />
         </div>
