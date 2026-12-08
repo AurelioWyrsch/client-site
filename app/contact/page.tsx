@@ -14,7 +14,14 @@ export default function ContactPage() {
         Come by the shop, call us, or send an email. For orders, calling is fastest.
       </p>
 
-      <div className="mt-10 grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-6">
+      <section aria-labelledby="closing-title" className="mt-10 rounded-[24px] bg-sorrell-100 p-[clamp(22px,4vw,32px)]">
+        <h2 id="closing-title" className="m-0 text-[28px] leading-tight font-semibold">
+          Closed over Christmas
+        </h2>
+        <p className="m-0 mt-4">We are closed from 24 to 26 December. From 27 December we are open as usual.</p>
+      </section>
+
+      <div className="mt-6 grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-6">
         <section aria-labelledby="hours-title" className="rounded-[24px] bg-sorrell-100 p-[clamp(22px,4vw,32px)]">
           <h2 id="hours-title" className="m-0 text-[28px] leading-tight font-semibold">
             Opening hours
