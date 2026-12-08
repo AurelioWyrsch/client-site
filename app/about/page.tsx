@@ -26,7 +26,7 @@ export default function AboutPage() {
             Zopf every Saturday night.
           </p>
           <p className="m-0 text-lg">
-            We are six people: three in the bakery, three in the shop and café. We start at four in the morning so the
+            We are eight people: four in the bakery, four in the shop and café. We start at four in the morning so the
             first Gipfeli are on the counter when the doors open.
           </p>
         </div>
