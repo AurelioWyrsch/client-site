@@ -72,6 +72,14 @@ export default function ContactPage() {
             Bus 47 from Seeblick station to Sonnenberg Dorf, then two minutes on foot. Parking behind the church.
           </p>
         </section>
+
+        <section aria-labelledby="bank-title" className="rounded-[24px] bg-sorrell-100 p-[clamp(22px,4vw,32px)]">
+          <h2 id="bank-title" className="m-0 text-[28px] leading-tight font-semibold">
+            Bank details
+          </h2>
+          <p className="m-0 mt-4 text-lg [overflow-wrap:anywhere]">IBAN: CH56 0483 5012 3456 7800 9</p>
+          <p className="m-0 mt-2 text-lg">Account holder: Bäckerei Sonnenberg</p>
+        </section>
       </div>
     </div>
   );
