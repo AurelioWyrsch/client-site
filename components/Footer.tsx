@@ -4,7 +4,7 @@ import type { OpeningRow } from "@/lib/opening";
 
 export const OPENING_HOURS: OpeningRow[] = [
   { days: "Mon–Fri", weekdays: [1, 2, 3, 4, 5], hours: "06:30–18:30" },
-  { days: "Saturday", weekdays: [6], hours: "07:00–16:00" },
+  { days: "Saturday", weekdays: [6], hours: "07:00–14:00" },
   { days: "Sunday", weekdays: [0], hours: "07:30–12:00" },
 ];
 
