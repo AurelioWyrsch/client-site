@@ -57,7 +57,7 @@ const MENU: { category: string; intro: string; photo: string; src?: string; posi
     position: "50% 72%",
     items: [
       { name: "Café crème", description: "", price: "4.20", allergens: "milk" },
-      { name: "Cappuccino", description: "", price: "4.80", allergens: "milk" },
+      { name: "Cappuccino", description: "", price: "5.00", allergens: "milk" },
       { name: "Ovomaltine", description: "Hot or cold", price: "4.50", allergens: "gluten, milk" },
       { name: "Dorfplatz breakfast", description: "Zopf, butter, jam, a Gipfeli and a coffee", price: "12.50", allergens: "gluten, milk, egg" },
     ],

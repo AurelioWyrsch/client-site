@@ -39,7 +39,7 @@ const FROM_THE_COUNTER = [
     src: "/images/cappuccino-wooden-table.jpg",
     items: [
       { name: "Café crème", note: "", price: "4.20" },
-      { name: "Cappuccino", note: "", price: "4.80" },
+      { name: "Cappuccino", note: "", price: "5.00" },
       { name: "Dorfplatz breakfast", note: "Zopf, butter, jam and a coffee", price: "12.50" },
     ],
   },
