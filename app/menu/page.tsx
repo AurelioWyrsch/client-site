@@ -39,7 +39,9 @@ const MENU: { category: string; intro: string; photo: string; src?: string; posi
   {
     category: "Cakes",
     intro: "Whole cakes can be ordered two days ahead.",
-    photo: "A whole Engadiner Nusstorte with one slice cut",
+    photo: "A nut cake and pastries on the counter",
+    src: "/images/pastry-counter-cake.jpg",
+    position: "60% 78%",
     items: [
       { name: "Engadiner Nusstorte, slice", description: "Shortcrust filled with caramel and walnuts", price: "4.80", allergens: "gluten, milk, egg, nuts" },
       { name: "Engadiner Nusstorte, whole", description: "Serves eight to ten", price: "32.00", allergens: "gluten, milk, egg, nuts" },

@@ -24,7 +24,9 @@ const FROM_THE_COUNTER = [
   },
   {
     title: "Pastries and cakes",
-    photo: "Nussgipfel and a slice of Nusstorte on the counter",
+    photo: "Pastries and a nut cake on the counter",
+    src: "/images/pastry-counter-cake.jpg",
+    position: "50% 75%",
     items: [
       { name: "Butter Gipfeli", note: "The Swiss croissant", price: "1.80" },
       { name: "Nussgipfel", note: "Hazelnut-filled pastry crescent", price: "2.60" },
@@ -151,7 +153,7 @@ export default async function Home() {
         <div className="mt-[clamp(28px,4vw,44px)] grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-x-8 gap-y-12">
           {FROM_THE_COUNTER.map((group) => (
             <div key={group.title}>
-              <Photo alt={group.photo} src={group.src} className="aspect-[4/3] rounded-[24px]" sizes="(min-width: 1000px) 33vw, 100vw" />
+              <Photo alt={group.photo} src={group.src} position={group.position} className="aspect-[4/3] rounded-[24px]" sizes="(min-width: 1000px) 33vw, 100vw" />
               <h3 className="m-0 mt-6 mb-3 text-[26px] leading-tight font-semibold">{group.title}</h3>
               <ul className="m-0 list-none p-0">
                 {group.items.map((item) => (

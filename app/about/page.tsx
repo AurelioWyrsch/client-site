@@ -56,7 +56,7 @@ export default function AboutPage() {
       </section>
 
       <section className="shell grid items-center gap-x-16 gap-y-8 py-[clamp(56px,8vw,96px)] min-[860px]:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-        <Photo alt="Zöpfe braided for Sunday on a floured table" className="aspect-[3/2] rounded-[24px]" sizes="(min-width: 860px) 58vw, 100vw" />
+        <Photo alt="A sliced Zopf on a wooden board" src="/images/zopf-sliced.jpg" position="50% 62%" className="aspect-[3/2] rounded-[24px]" sizes="(min-width: 860px) 58vw, 100vw" />
         <div className="flex flex-col gap-4">
           <h2 className="m-0 text-[clamp(30px,3.4vw,40px)] leading-tight font-semibold">The Saturday Zopf</h2>
           <p className="m-0 text-lg">

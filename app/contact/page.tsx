@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Photo } from "@/components/Photo";
 import { EMAIL, PHONE, PHONE_HREF } from "@/lib/contact";
 
 export const metadata: Metadata = {
@@ -74,8 +73,6 @@ export default function ContactPage() {
           </p>
         </section>
       </div>
-
-      <Photo alt="The shop front on the Dorfplatz" className="mt-6 aspect-[16/9] rounded-[24px] min-[700px]:aspect-[21/8]" />
     </div>
   );
 }
