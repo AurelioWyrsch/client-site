@@ -167,6 +167,18 @@ export default async function Home() {
         </div>
       </section>
 
+      <section aria-labelledby="christmas-title" className="shell pb-[clamp(56px,8vw,96px)]">
+        <div className="flex max-w-[56ch] flex-col gap-5">
+          <h2 id="christmas-title" className="m-0 text-[clamp(32px,4vw,44px)] leading-none font-semibold tracking-[-0.02em]">
+            Christmas cookies are here
+          </h2>
+          <p className="m-0 text-lg">Mailänderli, Zimtsterne and Spitzbuebe, baked from 1 December. Order a box by phone.</p>
+          <a href={PHONE_HREF} className="btn btn-copper self-start">
+            Call to order
+          </a>
+        </div>
+      </section>
+
       <section aria-labelledby="family-title" className="bg-sorrell">
         <div className="shell grid items-center gap-x-16 gap-y-10 py-[clamp(56px,8vw,96px)] min-[860px]:grid-cols-2">
           <div className="flex max-w-[56ch] flex-col gap-5">
