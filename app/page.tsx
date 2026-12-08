@@ -221,7 +221,7 @@ export default async function Home() {
           </div>
           <div>
             <h3 className="eyebrow m-0 mb-3 text-sorrell">Order ahead</h3>
-            <p className="m-0">Zopf and cakes for Sunday: call by Friday noon.</p>
+            <p className="m-0">Zopf and cakes for Sunday: call by Thursday noon.</p>
             <p className="m-0 mt-3 font-heading text-2xl font-semibold whitespace-nowrap">
               <a href={PHONE_HREF} className="text-sorrell no-underline hover:underline">
                 {PHONE}

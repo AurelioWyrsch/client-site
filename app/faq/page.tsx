@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 const QUESTIONS = [
   {
     question: "Can I order a Zopf or a cake for Sunday?",
-    answer: `Yes. Call us on ${PHONE} by Friday noon and we'll keep it for you. Whole cakes need two days' notice.`,
+    answer: `Yes. Call us on ${PHONE} by Thursday noon and we'll keep it for you. Whole cakes need two days' notice.`,
   },
   {
     question: "Do you label allergens?",

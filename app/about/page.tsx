@@ -61,7 +61,7 @@ export default function AboutPage() {
           <h2 className="m-0 text-[clamp(30px,3.4vw,40px)] leading-tight font-semibold">The Saturday Zopf</h2>
           <p className="m-0 text-lg">
             Every Saturday night Lea braids around two hundred Zöpfe for Sunday morning. If you want one for sure,
-            order by Friday noon.
+            order by Thursday noon.
           </p>
           <Link href="/faq" className="arrow-link self-start text-copper">
             How to order

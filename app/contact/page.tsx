@@ -53,7 +53,7 @@ export default function ContactPage() {
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
           </p>
           <p className="m-0 mt-4">
-            Orders for Zopf and whole cakes: call by Friday noon for the weekend, otherwise two days ahead.
+            Orders for Zopf and whole cakes: call by Thursday noon for the weekend, otherwise two days ahead.
           </p>
         </section>
 
