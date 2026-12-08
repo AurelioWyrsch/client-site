@@ -46,6 +46,7 @@ const MENU: { category: string; intro: string; photo: string; src?: string; posi
       { name: "Engadiner Nusstorte, slice", description: "Shortcrust filled with caramel and walnuts", price: "4.80", allergens: "gluten, milk, egg, nuts" },
       { name: "Engadiner Nusstorte, whole", description: "Serves eight to ten", price: "32.00", allergens: "gluten, milk, egg, nuts" },
       { name: "Rüeblitorte, slice", description: "Swiss carrot cake with almonds", price: "4.50", allergens: "gluten, egg, nuts" },
+      { name: "Linzertorte, slice", description: "Spiced almond tart with raspberry jam", price: "4.90", allergens: "gluten, egg, nuts" },
       { name: "Fruit tart of the season", description: "Ask at the counter what's in it today", price: "5.20", allergens: "gluten, milk, egg" },
     ],
   },
