@@ -13,15 +13,15 @@ const LINKS = [
 export function NavLinks() {
   const pathname = usePathname();
   return (
-    <ul className="m-0 flex list-none flex-wrap gap-x-6 p-0 font-medium min-[821px]:gap-x-7">
+    <ul className="m-0 flex list-none gap-x-6 overflow-x-auto p-0 min-[900px]:gap-x-7">
       {LINKS.map((link) => {
         const current = pathname === link.href;
         return (
-          <li key={link.href}>
+          <li key={link.href} className="shrink-0">
             <Link
               href={link.href}
               aria-current={current ? "page" : undefined}
-              className={`inline-block py-2.5 no-underline hover:underline ${current ? "font-bold underline decoration-2" : ""}`}
+              className={`eyebrow inline-block py-2.5 no-underline decoration-copper decoration-2 underline-offset-[6px] hover:underline ${current ? "underline" : ""}`}
             >
               {link.label}
             </Link>

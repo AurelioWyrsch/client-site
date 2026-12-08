@@ -30,7 +30,7 @@ A village family bakery with a small café: baked on site every morning, recipes
 - Content is written **inline** in pages and components (JSX text, string constants, small arrays of objects), as a freelance developer would, never in one central content file. Keep it that way: don't centralise content when changing the design.
 - Prices and other content values are strings, so a content change stays a text change.
 - Pages: `/` (home), `/about`, `/menu`, `/contact`, `/faq`, plus a shared header and footer.
-- The home page's hero illustration is the counter scene in `components/illustrations/`.
+- Photos go through `components/Photo.tsx`: a placeholder until the photo is added under `public/images/`.
 
 ## Capabilities and Constraints
 
@@ -39,7 +39,7 @@ A village family bakery with a small café: baked on site every morning, recipes
 - Every name, address, phone number and person is **clearly fictional**:
   - the address is "Dorfplatz 3, 6099 Sonnenberg (LU)", an invented village;
   - the street and phone number are invented, with no real business implied.
-- Imagery is illustration, not photography: flat illustrated bakery still lifes (the user chose mockup version B on 2026-11-28).
+- Imagery is photography: bakery, products and people (redesign of 2026-12-08). Until the photos are chosen, each one is a placeholder that says what it shows.
 
 ## Brand Commitments
 

@@ -1,9 +1,7 @@
 import Link from "next/link";
 import { connection } from "next/server";
 import { OPENING_HOURS } from "@/components/Footer";
-import { CounterScene } from "@/components/illustrations/CounterScene";
-import { NusstorteIllustration } from "@/components/illustrations/NusstorteIllustration";
-import { ZopfIllustration } from "@/components/illustrations/ZopfIllustration";
+import { Photo } from "@/components/Photo";
 import { EMAIL, PHONE, PHONE_HREF } from "@/lib/contact";
 import { openingToday } from "@/lib/opening";
 
@@ -16,6 +14,8 @@ const FRESH_TODAY = [
 const FROM_THE_COUNTER = [
   {
     title: "Bread",
+    photo: "A basket of fresh bread and rolls",
+    src: "/images/bread-basket.jpg",
     items: [
       { name: "Butterzopf, 500 g", note: "Braided butter bread, grandfather Ernst's recipe", price: "6.40" },
       { name: "Ruchbrot", note: "Dark farmhouse loaf", price: "4.90" },
@@ -24,6 +24,9 @@ const FROM_THE_COUNTER = [
   },
   {
     title: "Pastries and cakes",
+    photo: "Pastries and a nut cake on the counter",
+    src: "/images/pastry-counter-cake.jpg",
+    position: "50% 75%",
     items: [
       { name: "Butter Gipfeli", note: "The Swiss croissant", price: "1.80" },
       { name: "Nussgipfel", note: "Hazelnut-filled pastry crescent", price: "2.60" },
@@ -32,6 +35,8 @@ const FROM_THE_COUNTER = [
   },
   {
     title: "Café",
+    photo: "A cappuccino on a wooden café table",
+    src: "/images/cappuccino-wooden-table.jpg",
     items: [
       { name: "Café crème", note: "", price: "4.20" },
       { name: "Cappuccino", note: "", price: "4.80" },
@@ -40,12 +45,14 @@ const FROM_THE_COUNTER = [
   },
 ];
 
-function PriceRow({ name, price, bold = false }: { name: string; price: string; bold?: boolean }) {
+function PriceRow({ name, price, note }: { name: string; price: string; note?: string }) {
   return (
-    <div className="flex items-baseline gap-2">
-      <span className={bold ? "font-bold" : undefined}>{name}</span>
-      <span aria-hidden="true" className="flex-1 border-b-2 border-dotted border-leader" />
-      <span className="font-bold tabular-nums">{price}</span>
+    <div className="border-t border-karaka/10 py-3">
+      <div className="flex items-baseline justify-between gap-4">
+        <span className="font-semibold">{name}</span>
+        <span className="font-semibold tabular-nums">{price}</span>
+      </div>
+      {note && <p className="m-0 text-[15px] text-karaka-soft">{note}</p>}
     </div>
   );
 }
@@ -58,161 +65,140 @@ export default async function Home() {
 
   return (
     <>
-      <section className="mx-auto grid max-w-[1240px] grid-cols-1 items-start gap-x-12 gap-y-6 px-[clamp(16px,4vw,32px)] pt-[clamp(24px,6vw,56px)] pb-[clamp(48px,7vw,72px)] [grid-template-areas:'title'_'receipt'_'window'] min-[821px]:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] min-[821px]:gap-y-8 min-[821px]:[grid-template-areas:'title_receipt'_'window_receipt']">
-        <div className="flex min-w-0 flex-col gap-4 min-[821px]:gap-5 [grid-area:title]">
-          <h1 className="m-0 font-display text-[clamp(40px,10.5vw,96px)] leading-[0.92] font-bold tracking-[-0.02em] uppercase">
-            Bäckerei
-            <br />
-            Sonnenberg
-          </h1>
-          <p className="m-0 max-w-[34ch] text-[clamp(18px,2.4vw,21px)] leading-[1.45]">
-            Family bakery and café on the Dorfplatz since 1961. Everything on the counter is baked here, starting at
-            four every mornig.
-          </p>
+      <section aria-labelledby="home-title" className="relative isolate">
+        <div className="absolute inset-x-0 top-0 -z-10 h-[clamp(460px,78vh,720px)] min-[1000px]:h-full">
+          <Photo alt="Butter Gipfeli on a baking tray, out of the oven at 5:30" src="/images/butter-gipfeli-tray.jpg" className="h-full" priority />
+          <div aria-hidden="true" className="absolute inset-0 bg-linear-to-t from-karaka/90 via-karaka/40 to-karaka/0" />
+          <div aria-hidden="true" className="absolute inset-0 bg-linear-to-r from-karaka/45 to-karaka/0 to-60%" />
         </div>
-
-        <figure className="relative m-0 mb-[18px] min-w-0 [grid-area:window]">
-          <div className="rounded-[22px] border-[3px] border-ink bg-kraft-deep p-2.5">
-            <div className="aspect-[16/10] overflow-hidden rounded-[14px] bg-[#bfe2f2]">
-              <CounterScene className="block h-full w-full" />
+        <div className="shell grid gap-8 pb-10 min-[1000px]:min-h-[clamp(600px,82vh,780px)] min-[1000px]:grid-cols-[minmax(0,1fr)_400px] min-[1000px]:items-end min-[1000px]:gap-12 min-[1000px]:pb-14">
+          <div className="flex min-h-[clamp(460px,78vh,720px)] flex-col justify-end pb-8 text-flour min-[1000px]:min-h-0 min-[1000px]:pb-2">
+            <p className="eyebrow m-0 text-sorrell-300">Bakery and café on the Dorfplatz</p>
+            <h1
+              id="home-title"
+              className="m-0 mt-3 text-[clamp(46px,8.4vw,92px)] leading-none font-semibold tracking-[-0.02em]"
+            >
+              Bäckerei Sonnenberg
+            </h1>
+            <p className="m-0 mt-5 max-w-[36ch] text-[clamp(17px,2.2vw,21px)] leading-normal text-sorrell-100">
+              Family bakery and café on the Dorfplatz since 1961. Everything on the counter is baked here, starting at
+              four every mornig.
+            </p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link href="/menu" className="btn btn-copper">
+                See the whole menu
+              </Link>
+              <a href={PHONE_HREF} className="btn btn-outline text-flour">
+                Call to order
+              </a>
             </div>
           </div>
-          <figcaption className="absolute bottom-[-18px] left-7 -rotate-2 rounded-md border-2 border-ink bg-paper px-3 py-1.5 font-display text-base font-semibold">
-            Butter Gipfeli, out of the oven at 5:30
-          </figcaption>
-        </figure>
 
-        <aside
-          aria-label="Today"
-          className="flex min-w-0 flex-col gap-4 rounded bg-paper min-[821px]:gap-5 p-[clamp(20px,5vw,32px)] shadow-[0_18px_40px_-18px_rgba(43,29,20,0.55)] [grid-area:receipt]"
-        >
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            {isOpen ? (
-              <span className="inline-block -rotate-[4deg] rounded-md border-[3px] border-stamp px-3 py-1 font-display text-[26px] font-bold tracking-[0.06em] text-stamp uppercase">
-                Open now
-              </span>
-            ) : (
-              <span className="inline-block -rotate-[4deg] rounded-md border-[3px] border-ink px-3 py-1 font-display text-[26px] font-bold tracking-[0.06em] uppercase">
-                Closed
-              </span>
-            )}
-            <span className="font-medium text-ink-soft">{dayName}</span>
-          </div>
-          <div>
-            <p className="m-0 font-display text-[clamp(40px,11vw,58px)] leading-none font-bold tracking-[-0.02em] tabular-nums">
-              {today ? today.hours : "Closed today"}
-            </p>
-            <p className="m-0 mt-1.5 flex flex-wrap gap-x-3 text-ink-soft tabular-nums">
-              {otherDays.map((row) => (
-                <span key={row.days} className="whitespace-nowrap">
-                  {row.days} {row.hours}
+          <aside
+            aria-label="Today"
+            className="flex flex-col gap-5 rounded-[24px] bg-flour p-[clamp(22px,4vw,30px)] shadow-[0_24px_60px_-24px_rgb(31_22_11/0.55)]"
+          >
+            <div className="flex items-center justify-between gap-3">
+              {isOpen ? (
+                <span className="eyebrow inline-flex items-center gap-2 rounded-full bg-copper px-3 py-1.5 text-sorrell-100">
+                  <span aria-hidden="true" className="h-2 w-2 rounded-full bg-sorrell-300 motion-safe:animate-pulse" />
+                  Open now
                 </span>
-              ))}
-            </p>
-          </div>
-          <div className="border-t-2 border-dashed border-leader pt-[18px]">
-            <div className="mb-3 flex items-baseline justify-between gap-3">
-              <h2 className="m-0 font-display text-xl font-bold tracking-[0.04em] uppercase">Fresh today</h2>
-              <p className="m-0 text-sm text-ink-soft">Prices in CHF</p>
+              ) : (
+                <span className="eyebrow inline-flex rounded-full border border-karaka/30 px-3 py-1.5">Closed</span>
+              )}
+              <span className="font-medium text-karaka-soft">{dayName}</span>
             </div>
-            <ul className="m-0 flex list-none flex-col gap-2.5 p-0">
-              {FRESH_TODAY.map((item) => (
-                <li key={item.name}>
-                  <PriceRow name={item.name} price={item.price} />
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="flex flex-wrap gap-3">
-            <Link
-              href="/menu"
-              className="flex-[1_1_180px] rounded-md bg-ink px-[18px] py-3.5 text-center font-bold text-paper no-underline hover:bg-stamp hover:text-paper"
-            >
-              See the whole menu
-            </Link>
-            <a
-              href={PHONE_HREF}
-              className="flex-[1_1_160px] rounded-md border-2 border-ink px-4 py-3 text-center font-bold no-underline hover:border-stamp"
-            >
-              Call to order
-            </a>
-          </div>
-          <p className="m-0 text-[15px] text-ink-soft">
-            Dorfplatz 3, 6099 Sonnenberg · <Link href="/contact">Directions</Link>
-          </p>
-        </aside>
-      </section>
-
-      <section aria-labelledby="counter-title" className="bg-paper">
-        <div className="mx-auto flex max-w-[1240px] flex-col gap-[clamp(28px,4vw,40px)] px-[clamp(16px,4vw,32px)] py-[clamp(48px,8vw,72px)]">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <h2
-              id="counter-title"
-              className="m-0 font-display text-[clamp(36px,4vw,56px)] leading-none font-bold tracking-[-0.02em] uppercase"
-            >
-              From the counter
-            </h2>
-            <Link href="/menu" className="font-bold">
-              Full menu and allergens
-            </Link>
-          </div>
-          <div className="flex flex-wrap gap-4">
-            <div className="h-44 min-w-0 flex-[2_1_420px] overflow-hidden min-[700px]:h-60 rounded-[14px] border-[3px] border-ink bg-[#f4c95d]">
-              <ZopfIllustration className="block h-full w-full" />
+            <div>
+              <p className="m-0 font-heading text-[clamp(38px,10vw,46px)] leading-none font-semibold tracking-[-0.02em] whitespace-nowrap">
+                {today ? today.hours : "Closed today"}
+              </p>
+              <p className="m-0 mt-2 flex flex-wrap gap-x-4 text-[15px] text-karaka-soft tabular-nums">
+                {otherDays.map((row) => (
+                  <span key={row.days} className="whitespace-nowrap">
+                    {row.days} {row.hours}
+                  </span>
+                ))}
+              </p>
             </div>
-            <div className="h-60 min-w-0 flex-[1_1_260px] overflow-hidden rounded-[14px] border-[3px] border-ink bg-[#2a3fc7]">
-              <NusstorteIllustration className="block h-full w-full" />
-            </div>
-          </div>
-          <div className="grid grid-cols-[repeat(auto-fit,minmax(min(280px,100%),1fr))] gap-10">
-            {FROM_THE_COUNTER.map((group) => (
-              <div key={group.title}>
-                <h3 className="m-0 mb-3.5 border-b-[3px] border-ink pb-1.5 font-display text-2xl font-bold uppercase">
-                  {group.title}
-                </h3>
-                <ul className="m-0 flex list-none flex-col gap-3.5 p-0">
-                  {group.items.map((item) => (
-                    <li key={item.name}>
-                      <PriceRow name={item.name} price={item.price} bold />
-                      {item.note && <span className="text-[15px] text-ink-soft">{item.note}</span>}
-                    </li>
-                  ))}
-                </ul>
+            <div>
+              <div className="mb-1 flex items-baseline justify-between gap-3">
+                <h2 className="m-0 text-xl font-semibold">Fresh today</h2>
+                <p className="m-0 text-sm text-karaka-soft">Prices in CHF</p>
               </div>
-            ))}
-          </div>
+              <ul className="m-0 list-none p-0">
+                {FRESH_TODAY.map((item) => (
+                  <li key={item.name}>
+                    <PriceRow name={item.name} price={item.price} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <p className="m-0 border-t border-karaka/10 pt-4 text-[15px] text-karaka-soft">
+              Dorfplatz 3, 6099 Sonnenberg · <Link href="/contact" className="font-semibold text-copper">Directions</Link>
+            </p>
+          </aside>
         </div>
       </section>
 
-      <section
-        aria-labelledby="family-title"
-        className="mx-auto flex max-w-[1240px] flex-wrap items-start gap-x-16 gap-y-8 px-[clamp(16px,4vw,32px)] py-[clamp(56px,8vw,80px)]"
-      >
-        <h2
-          id="family-title"
-          className="m-0 flex-[1_1_360px] font-display text-[clamp(36px,4vw,56px)] leading-none font-bold tracking-[-0.02em] uppercase"
-        >
-          Three generations at the same oven
-        </h2>
-        <div className="flex max-w-[62ch] flex-[1_1_440px] flex-col gap-4">
-          <p className="m-0">
-            Ernst Amrein opened the bakery on the Dorfplatz in 1961, with one oven and a recipe for Zopf he never wrote
-            down. His daughter Margrit added the café. Today his granddaughter Lea bakes the same Zopf every Saturday
-            night, and the Nusstorte still follows his handwritten card.
-          </p>
-          <Link href="/about" className="font-bold">
-            More about the family
+      <section aria-labelledby="counter-title" className="shell py-[clamp(56px,8vw,96px)]">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <h2 id="counter-title" className="m-0 text-[clamp(36px,4.6vw,56px)] leading-[1.05] font-semibold tracking-[-0.02em]">
+            From the counter
+          </h2>
+          <Link href="/menu" className="arrow-link text-copper">
+            Full menu and allergens
           </Link>
         </div>
+        <div className="mt-[clamp(28px,4vw,44px)] grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-x-8 gap-y-12">
+          {FROM_THE_COUNTER.map((group) => (
+            <div key={group.title}>
+              <Photo alt={group.photo} src={group.src} position={group.position} className="aspect-[4/3] rounded-[24px]" sizes="(min-width: 1000px) 33vw, 100vw" />
+              <h3 className="m-0 mt-6 mb-3 text-[26px] leading-tight font-semibold">{group.title}</h3>
+              <ul className="m-0 list-none p-0">
+                {group.items.map((item) => (
+                  <li key={item.name}>
+                    <PriceRow name={item.name} price={item.price} note={item.note} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
       </section>
 
-      <section aria-labelledby="visit-title" className="mx-auto max-w-[1240px] px-[clamp(16px,4vw,32px)] pb-[clamp(56px,8vw,80px)]">
-        <div className="grid grid-cols-1 gap-10 rounded-[18px] min-[821px]:grid-cols-3 border-[3px] border-ink bg-paper p-[clamp(20px,5vw,40px)]">
-          <h2 id="visit-title" className="col-span-full m-0 font-display text-[28px] font-bold uppercase">
+      <section aria-labelledby="family-title" className="bg-sorrell">
+        <div className="shell grid items-center gap-x-16 gap-y-10 py-[clamp(56px,8vw,96px)] min-[860px]:grid-cols-2">
+          <div className="flex max-w-[56ch] flex-col gap-5">
+            <p className="eyebrow m-0">Since 1961</p>
+            <h2 id="family-title" className="m-0 text-[clamp(36px,4.6vw,56px)] leading-[1.05] font-semibold tracking-[-0.02em]">
+              Three generations at the same oven
+            </h2>
+            <p className="m-0 text-lg">
+              Ernst Amrein opened the bakery on the Dorfplatz in 1961, with one oven and a recipe for Zopf he never
+              wrote down. His daughter Margrit added the café. Today his granddaughter Lea bakes the same Zopf every
+              Saturday night, and the Nusstorte still follows his handwritten card.
+            </p>
+            <Link href="/about" className="arrow-link self-start">
+              More about the family
+            </Link>
+          </div>
+          <Photo
+            alt="Fresh loaves in a paper bag"
+            src="/images/loaves-paper-bag.jpg"
+            className="aspect-[4/3] rounded-[24px]"
+            sizes="(min-width: 860px) 50vw, 100vw"
+          />
+        </div>
+      </section>
+
+      <section aria-labelledby="visit-title" className="shell py-[clamp(56px,8vw,96px)]">
+        <div className="grid grid-cols-1 gap-10 rounded-[28px] bg-karaka p-[clamp(24px,5vw,48px)] text-sorrell-100 min-[860px]:grid-cols-3">
+          <h2 id="visit-title" className="col-span-full m-0 text-[clamp(32px,4vw,44px)] leading-none font-semibold text-sorrell">
             Visit us
           </h2>
           <div>
-            <h3 className="m-0 mb-2 font-display text-xl font-bold uppercase">Find us</h3>
+            <h3 className="eyebrow m-0 mb-3 text-sorrell">Find us</h3>
             <p className="m-0">
               Dorfplatz 3
               <br />
@@ -221,11 +207,11 @@ export default async function Home() {
             <p className="m-0 mt-2">Bus 47 to Sonnenberg Dorf. Parking behind the church.</p>
           </div>
           <div>
-            <h3 className="m-0 mb-2 font-display text-xl font-bold uppercase">Opening hours</h3>
+            <h3 className="eyebrow m-0 mb-3 text-sorrell">Opening hours</h3>
             <table className="w-full border-collapse tabular-nums">
               <tbody>
                 {OPENING_HOURS.map((row) => (
-                  <tr key={row.days} className={row === today ? "font-bold text-stamp" : undefined}>
+                  <tr key={row.days} className={row === today ? "font-bold text-flour" : undefined}>
                     <td className="py-0.5 pr-4">{row.days}</td>
                     <td className="py-0.5">{row.hours}</td>
                   </tr>
@@ -234,12 +220,14 @@ export default async function Home() {
             </table>
           </div>
           <div>
-            <h3 className="m-0 mb-2 font-display text-xl font-bold uppercase">Order ahead</h3>
+            <h3 className="eyebrow m-0 mb-3 text-sorrell">Order ahead</h3>
             <p className="m-0">Zopf and cakes for Sunday: call by Friday noon.</p>
-            <p className="m-0 mt-2 font-bold tabular-nums">
-              <a href={PHONE_HREF}>{PHONE}</a>
+            <p className="m-0 mt-3 font-heading text-2xl font-semibold whitespace-nowrap">
+              <a href={PHONE_HREF} className="text-sorrell no-underline hover:underline">
+                {PHONE}
+              </a>
             </p>
-            <p className="m-0 mt-1 text-[15px] whitespace-nowrap">
+            <p className="m-0 mt-1 text-[15px] [overflow-wrap:anywhere]">
               <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             </p>
           </div>
