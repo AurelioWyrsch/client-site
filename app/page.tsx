@@ -6,7 +6,7 @@ import { EMAIL, PHONE, PHONE_HREF } from "@/lib/contact";
 import { openingToday } from "@/lib/opening";
 
 const FRESH_TODAY = [
-  { name: "Butter Gipfeli", price: "1.80" },
+  { name: "Butter Gipfeli", price: "1.90" },
   { name: "Butterzopf, 500 g", price: "6.40" },
   { name: "Engadiner Nusstorte, slice", price: "4.80" },
 ];
@@ -28,7 +28,7 @@ const FROM_THE_COUNTER = [
     src: "/images/pastry-counter-cake.jpg",
     position: "50% 75%",
     items: [
-      { name: "Butter Gipfeli", note: "The Swiss croissant", price: "1.80" },
+      { name: "Butter Gipfeli", note: "The Swiss croissant", price: "1.90" },
       { name: "Nussgipfel", note: "Hazelnut-filled pastry crescent", price: "2.60" },
       { name: "Engadiner Nusstorte, slice", note: "Caramel and walnut tart", price: "4.80" },
     ],
