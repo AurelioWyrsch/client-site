@@ -19,6 +19,12 @@ export default function ContactPage() {
           <h2 id="hours-title" className="m-0 text-[28px] leading-tight font-semibold">
             Opening hours
           </h2>
+          <div className="mt-4 rounded-[16px] border border-karaka/10 bg-flour p-4">
+            <h3 className="m-0 text-lg leading-tight font-semibold">Closed over Christmas</h3>
+            <p className="m-0 mt-1 text-[15px]">
+              We are closed from 24 to 26 December. From 27 December we are open as usual.
+            </p>
+          </div>
           <table className="mt-4 w-full border-collapse text-lg tabular-nums">
             <tbody>
               <tr className="border-t border-karaka/10">
@@ -36,7 +42,7 @@ export default function ContactPage() {
             </tbody>
           </table>
           <p className="m-0 mt-4 text-[15px] text-karaka-soft">
-            The café closes half an hour before the shop. Closed on 25 and 26 December and on 1 January.
+            The café closes half an hour before the shop. Closed on 1 January.
           </p>
         </section>
 
