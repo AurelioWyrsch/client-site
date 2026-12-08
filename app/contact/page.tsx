@@ -27,7 +27,7 @@ export default function ContactPage() {
               </tr>
               <tr className="border-t border-karaka/10">
                 <th scope="row" className="py-2 pr-4 text-left font-normal">Saturday</th>
-                <td className="py-2 font-semibold">07:00–16:00</td>
+                <td className="py-2 font-semibold">07:00–14:00</td>
               </tr>
               <tr className="border-t border-karaka/10">
                 <th scope="row" className="py-2 pr-4 text-left font-normal">Sunday</th>
