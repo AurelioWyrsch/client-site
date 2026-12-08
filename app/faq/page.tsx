@@ -32,6 +32,10 @@ const QUESTIONS = [
     question: "Can I bring my dog to the café?",
     answer: "Of course, on a lead. We have a water bowl by the door.",
   },
+  {
+    question: "Do you deliver?",
+    answer: "Not yet, but you can order by phone and pick up your order in the shop.",
+  },
 ];
 
 export default function FaqPage() {
