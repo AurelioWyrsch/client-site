@@ -18,10 +18,10 @@ npm run dev                # development server with hot reload
 
 ```
 app/                 one folder per page: / (page.tsx), /menu, /about, /contact, /faq
-components/          Header, Footer, the logo seal and the illustrations
+components/          Header, Footer, NavLinks and Photo (photo or placeholder)
 lib/                 contact details and the "open now" calculation
 app/globals.css      colours and fonts (Tailwind theme)
-app/fonts/           self-hosted Zilla Slab and Karla
+app/fonts/           self-hosted Lora and Manrope
 ```
 
 The home page renders on every request so that "Open now" reflects the current time in Zurich. All other pages are static.

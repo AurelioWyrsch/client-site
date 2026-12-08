@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ZopfIllustration } from "@/components/illustrations/ZopfIllustration";
+import { Photo } from "@/components/Photo";
 
 export const metadata: Metadata = {
   title: "About us",
@@ -17,53 +17,52 @@ const MILESTONES = [
 export default function AboutPage() {
   return (
     <>
-      <div className="mx-auto flex max-w-[1240px] flex-wrap items-start gap-x-16 gap-y-8 px-[clamp(16px,4vw,32px)] py-[clamp(40px,7vw,64px)]">
-        <h1 className="m-0 flex-[1_1_360px] font-display text-[clamp(44px,8vw,80px)] leading-[0.95] font-bold tracking-[-0.02em] uppercase">
-          About us
-        </h1>
-        <div className="flex max-w-[62ch] flex-[1_1_440px] flex-col gap-4 text-lg">
-          <p className="m-0">
+      <div className="shell grid items-center gap-x-16 gap-y-10 py-[clamp(40px,7vw,72px)] min-[860px]:grid-cols-2">
+        <div className="flex max-w-[56ch] flex-col gap-5">
+          <h1 className="m-0 text-[clamp(48px,8vw,88px)] leading-none font-semibold tracking-[-0.02em]">About us</h1>
+          <p className="m-0 text-lg">
             In 1961, Ernst Amrein opened his bakery on the village square, with a single oven and a Zopf recipe he kept
             in his head. His daughter Margrit later added the café, and today his granddaughter Lea still bakes his
             Zopf every Saturday night.
           </p>
-          <p className="m-0">
+          <p className="m-0 text-lg">
             We are six people: three in the bakery, three in the shop and café. We start at four in the morning so the
             first Gipfeli are on the counter when the doors open.
           </p>
         </div>
+        <Photo
+          alt="The Amrein family in front of the bakery on the Dorfplatz"
+          className="aspect-[4/5] rounded-[24px] min-[860px]:aspect-[5/6]"
+          sizes="(min-width: 860px) 50vw, 100vw"
+          priority
+        />
       </div>
 
-      <section aria-labelledby="history-title" className="bg-paper">
-        <div className="mx-auto max-w-[1240px] px-[clamp(16px,4vw,32px)] py-[clamp(48px,8vw,72px)]">
-          <h2
-            id="history-title"
-            className="m-0 font-display text-[clamp(32px,4vw,48px)] leading-none font-bold tracking-[-0.02em] uppercase"
-          >
+      <section aria-labelledby="history-title" className="bg-sorrell">
+        <div className="shell py-[clamp(56px,8vw,88px)]">
+          <h2 id="history-title" className="m-0 text-[clamp(34px,4.4vw,52px)] leading-[1.05] font-semibold tracking-[-0.02em]">
             Sixty years on the Dorfplatz
           </h2>
-          <ol className="m-0 mt-8 grid list-none grid-cols-[repeat(auto-fit,minmax(min(240px,100%),1fr))] gap-8 p-0">
+          <ol className="m-0 mt-10 grid list-none grid-cols-[repeat(auto-fit,minmax(min(230px,100%),1fr))] gap-8 p-0">
             {MILESTONES.map((m) => (
-              <li key={m.year} className="border-t-[3px] border-ink pt-3">
-                <p className="m-0 font-display text-4xl font-bold tabular-nums">{m.year}</p>
-                <p className="m-0 mt-2">{m.text}</p>
+              <li key={m.year} className="border-t border-karaka/30 pt-4">
+                <p className="m-0 font-heading text-[44px] leading-none font-semibold">{m.year}</p>
+                <p className="m-0 mt-3">{m.text}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
 
-      <section className="mx-auto flex max-w-[1240px] flex-wrap items-center gap-8 px-[clamp(16px,4vw,32px)] py-[clamp(48px,8vw,72px)]">
-        <div className="h-44 min-w-0 flex-[2_1_420px] overflow-hidden min-[700px]:h-60 rounded-[14px] border-[3px] border-ink bg-[#f4c95d]">
-          <ZopfIllustration className="block h-full w-full" />
-        </div>
-        <div className="flex flex-[1_1_300px] flex-col gap-3">
-          <h2 className="m-0 font-display text-[28px] font-bold uppercase">The Saturday Zopf</h2>
-          <p className="m-0">
+      <section className="shell grid items-center gap-x-16 gap-y-8 py-[clamp(56px,8vw,96px)] min-[860px]:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+        <Photo alt="Zöpfe braided for Sunday on a floured table" className="aspect-[3/2] rounded-[24px]" sizes="(min-width: 860px) 58vw, 100vw" />
+        <div className="flex flex-col gap-4">
+          <h2 className="m-0 text-[clamp(30px,3.4vw,40px)] leading-tight font-semibold">The Saturday Zopf</h2>
+          <p className="m-0 text-lg">
             Every Saturday night Lea braids around two hundred Zöpfe for Sunday morning. If you want one for sure,
             order by Friday noon.
           </p>
-          <Link href="/faq" className="font-bold">
+          <Link href="/faq" className="arrow-link self-start text-copper">
             How to order
           </Link>
         </div>

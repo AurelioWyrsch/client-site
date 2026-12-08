@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Photo } from "@/components/Photo";
 
 export const metadata: Metadata = {
   title: "Menu",
@@ -8,10 +9,11 @@ export const metadata: Metadata = {
 
 type MenuItem = { name: string; description: string; price: string; allergens: string };
 
-const MENU: { category: string; intro: string; items: MenuItem[] }[] = [
+const MENU: { category: string; intro: string; photo: string; items: MenuItem[] }[] = [
   {
     category: "Bread",
     intro: "Baked every morning from four. What is left at closing goes to the Sonnenberg food bank.",
+    photo: "Loaves of Ruchbrot and sourdough cooling on a rack",
     items: [
       { name: "Butterzopf, 500 g", description: "Braided butter bread, the Sunday classic", price: "6.40", allergens: "gluten, milk, egg" },
       { name: "Butterzopf, 1 kg", description: "For big Sunday breakfasts", price: "11.80", allergens: "gluten, milk, egg" },
@@ -24,6 +26,7 @@ const MENU: { category: string; intro: string; items: MenuItem[] }[] = [
   {
     category: "Pastries",
     intro: "Gipfeli and Nussgipfel are out of the oven by 5:30.",
+    photo: "A tray of Butter Gipfeli and Nussgipfel",
     items: [
       { name: "Butter Gipfeli", description: "The Swiss croisant, made with butter", price: "1.80", allergens: "gluten, milk, egg" },
       { name: "Nussgipfel", description: "Pastry crescent filled with hazelnuts", price: "2.60", allergens: "gluten, milk, egg, nuts" },
@@ -34,6 +37,7 @@ const MENU: { category: string; intro: string; items: MenuItem[] }[] = [
   {
     category: "Cakes",
     intro: "Whole cakes can be ordered two days ahead.",
+    photo: "A whole Engadiner Nusstorte with one slice cut",
     items: [
       { name: "Engadiner Nusstorte, slice", description: "Shortcrust filled with caramel and walnuts", price: "4.80", allergens: "gluten, milk, egg, nuts" },
       { name: "Engadiner Nusstorte, whole", description: "Serves eight to ten", price: "32.00", allergens: "gluten, milk, egg, nuts" },
@@ -44,6 +48,7 @@ const MENU: { category: string; intro: string; items: MenuItem[] }[] = [
   {
     category: "Café",
     intro: "Served in the café until half an hour before closing.",
+    photo: "The Dorfplatz breakfast: Zopf, butter, jam and a coffee",
     items: [
       { name: "Café crème", description: "", price: "4.20", allergens: "milk" },
       { name: "Cappuccino", description: "", price: "4.80", allergens: "milk" },
@@ -53,40 +58,64 @@ const MENU: { category: string; intro: string; items: MenuItem[] }[] = [
   },
 ];
 
+/** "Café" → "cafe", for the section's anchor. */
+function anchor(category: string) {
+  return category.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+}
+
 export default function MenuPage() {
   return (
-    <div className="mx-auto max-w-[1240px] px-[clamp(16px,4vw,32px)] py-[clamp(40px,7vw,64px)]">
-      <h1 className="m-0 font-display text-[clamp(44px,8vw,80px)] leading-[0.95] font-bold tracking-[-0.02em] uppercase">
-        Menu
-      </h1>
-      <p className="m-0 mt-4 max-w-[60ch] text-lg">
+    <div className="shell py-[clamp(40px,7vw,72px)]">
+      <h1 className="m-0 text-[clamp(48px,8vw,88px)] leading-none font-semibold tracking-[-0.02em]">Menu</h1>
+      <p className="m-0 mt-5 max-w-[60ch] text-lg">
         Everything is baked in our kitchen behind the shop. Prices in CHF. Allergens are listed under each item; ask us
         if you need more detail.
       </p>
-      <div className="mt-10 grid grid-cols-1 gap-6 min-[760px]:grid-cols-2">
-        {MENU.map((section) => (
-          <section key={section.category} className="rounded bg-paper p-[clamp(20px,4vw,32px)]">
-            <h2 className="m-0 border-b-[3px] border-ink pb-1.5 font-display text-[28px] font-bold uppercase">
+      <nav aria-label="Menu sections" className="mt-8 border-b border-karaka/15 pb-3">
+        <ul className="m-0 flex list-none flex-wrap gap-x-[clamp(20px,3vw,40px)] gap-y-1 p-0">
+          {MENU.map((section) => (
+            <li key={section.category}>
+              <a
+                href={`#${anchor(section.category)}`}
+                className="font-heading text-[clamp(24px,3.2vw,36px)] text-karaka-soft no-underline hover:text-karaka"
+              >
+                {section.category}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      {MENU.map((section) => (
+        <section
+          key={section.category}
+          id={anchor(section.category)}
+          aria-labelledby={`${anchor(section.category)}-title`}
+          className="grid scroll-mt-32 gap-x-12 gap-y-8 border-b border-karaka/15 py-[clamp(36px,5vw,56px)] min-[900px]:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"
+        >
+          <div className="min-[900px]:sticky min-[900px]:top-28 min-[900px]:self-start">
+            <h2 id={`${anchor(section.category)}-title`} className="m-0 text-[clamp(30px,3.4vw,40px)] leading-tight font-semibold">
               {section.category}
             </h2>
-            <p className="m-0 mt-3 text-[15px] text-ink-soft">{section.intro}</p>
-            <ul className="m-0 mt-5 flex list-none flex-col gap-4 p-0">
-              {section.items.map((item) => (
-                <li key={item.name}>
-                  <div className="flex items-baseline gap-2">
-                    <span className="font-bold">{item.name}</span>
-                    <span aria-hidden="true" className="flex-1 border-b-2 border-dotted border-leader" />
-                    <span className="font-bold tabular-nums">{item.price}</span>
-                  </div>
-                  {item.description && <p className="m-0 text-[15px]">{item.description}</p>}
-                  <p className="m-0 text-sm text-ink-soft">Contains: {item.allergens}</p>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
-      </div>
-      <p className="m-0 mt-8">
+            <p className="m-0 mt-2 max-w-[44ch] text-karaka-soft">{section.intro}</p>
+            <Photo alt={section.photo} className="mt-6 aspect-[3/2] rounded-[24px]" sizes="(min-width: 900px) 40vw, 100vw" />
+          </div>
+          <ul className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] content-start gap-x-8 p-0">
+            {section.items.map((item) => (
+              <li key={item.name} className="border-t border-karaka/10 py-4">
+                <div className="flex items-baseline justify-between gap-4">
+                  <span className="text-lg font-semibold">{item.name}</span>
+                  <span className="font-semibold tabular-nums">{item.price}</span>
+                </div>
+                {item.description && <p className="m-0 mt-0.5 text-[15px]">{item.description}</p>}
+                <p className="m-0 mt-1 text-sm text-karaka-soft">Contains: {item.allergens}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+
+      <p className="m-0 mt-10 text-lg">
         Ordering a Zopf or a whole cake? See the <Link href="/faq">FAQ</Link> or <Link href="/contact">call us</Link>.
       </p>
     </div>

@@ -5,19 +5,17 @@ import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import "./globals.css";
 
-const zilla = localFont({
-  src: [
-    { path: "./fonts/zilla-slab-600-latin.woff2", weight: "600" },
-    { path: "./fonts/zilla-slab-700-latin.woff2", weight: "700" },
-  ],
-  variable: "--font-zilla",
+const lora = localFont({
+  src: "./fonts/lora-latin.woff2",
+  weight: "400 700",
+  variable: "--font-lora",
   display: "swap",
 });
 
-const karla = localFont({
-  src: "./fonts/karla-latin.woff2",
-  weight: "400 700",
-  variable: "--font-karla",
+const manrope = localFont({
+  src: "./fonts/manrope-latin.woff2",
+  weight: "400 800",
+  variable: "--font-manrope",
   display: "swap",
 });
 
@@ -32,7 +30,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${zilla.variable} ${karla.variable}`}>
+    <html lang="en" className={`${lora.variable} ${manrope.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <Header />
         <main className="flex-1">{children}</main>

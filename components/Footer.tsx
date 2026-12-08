@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { PHONE, PHONE_HREF } from "@/lib/contact";
 import type { OpeningRow } from "@/lib/opening";
-import { Seal } from "./Seal";
 
 export const OPENING_HOURS: OpeningRow[] = [
   { days: "Mon–Fri", weekdays: [1, 2, 3, 4, 5], hours: "06:30–18:30" },
@@ -11,14 +10,11 @@ export const OPENING_HOURS: OpeningRow[] = [
 
 export function Footer() {
   return (
-    <footer className="bg-ink text-cream">
-      <div className="mx-auto flex max-w-[1240px] flex-wrap items-start gap-x-16 gap-y-8 px-[clamp(16px,4vw,32px)] pt-[clamp(36px,6vw,48px)] pb-8">
-        <div className="flex flex-[1_1_260px] items-center gap-4">
-          <Seal className="h-16 w-16" />
-          <p className="m-0 font-display text-xl font-bold uppercase">Bäckerei Sonnenberg</p>
-        </div>
-        <div className="flex-[1_1_200px] tabular-nums">
-          <p className="m-0 mb-1.5 font-bold">Opening hours</p>
+    <footer className="bg-sorrell text-karaka">
+      <div className="shell grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-x-12 gap-y-8 pt-[clamp(40px,6vw,64px)] pb-8">
+        <p className="m-0 font-heading text-[28px] leading-tight font-semibold">Bäckerei Sonnenberg</p>
+        <div className="tabular-nums">
+          <p className="eyebrow m-0 mb-2">Opening hours</p>
           <ul className="m-0 list-none p-0">
             {OPENING_HOURS.map((row) => (
               <li key={row.days}>
@@ -27,23 +23,23 @@ export function Footer() {
             ))}
           </ul>
         </div>
-        <div className="flex-[1_1_250px]">
-          <p className="m-0 mb-1.5 font-bold">Contact</p>
+        <div>
+          <p className="eyebrow m-0 mb-2">Contact</p>
           <p className="m-0">
             Dorfplatz 3, 6099 Sonnenberg LU
             <br />
-            <a href={PHONE_HREF} className="hover:text-cream">
+            <a href={PHONE_HREF} className="tabular-nums">
               {PHONE}
             </a>
           </p>
         </div>
-        <nav aria-label="Footer" className="flex flex-[1_1_140px] flex-col">
-          <Link href="/menu" className="py-1.5 hover:text-cream">Menu</Link>
-          <Link href="/about" className="py-1.5 hover:text-cream">About us</Link>
-          <Link href="/faq" className="py-1.5 hover:text-cream">FAQ</Link>
-          <Link href="/contact" className="py-1.5 hover:text-cream">Contact</Link>
+        <nav aria-label="Footer" className="flex flex-col items-start">
+          <Link href="/menu" className="py-1 no-underline hover:underline">Menu</Link>
+          <Link href="/about" className="py-1 no-underline hover:underline">About us</Link>
+          <Link href="/faq" className="py-1 no-underline hover:underline">FAQ</Link>
+          <Link href="/contact" className="py-1 no-underline hover:underline">Contact</Link>
         </nav>
-        <p className="m-0 mt-4 flex-[1_1_100%] border-t border-ink-soft pt-5 text-sm text-cream-soft">
+        <p className="col-span-full m-0 mt-2 border-t border-karaka/20 pt-5 text-sm">
           A fictional bakery: demo client site for the Change Agent school project. Names, address and phone number are
           invented.
         </p>

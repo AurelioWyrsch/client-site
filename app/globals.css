@@ -1,49 +1,123 @@
 @import "tailwindcss";
 
-/* The paper bag: kraft ground, brown stamp ink, one stamp red for the live state. */
+/*
+ * Bäckerei Sonnenberg, Lora + Manrope brand.
+ * Sorrell brown is the ground of the brand, Karaka is the ink, Metallic copper is the one accent.
+ * Flour is the light reading ground. Every colour the site uses is defined here; see DESIGN.md.
+ */
 @theme {
-  --color-kraft: #c9a06b;
-  --color-kraft-deep: #b48a55;
-  --color-seam: #8a6a42;
-  --color-ink: #2b1d14;
-  --color-ink-soft: #5c4532;
-  --color-stamp: #8f2b1f;
-  --color-paper: #f6efe3;
-  --color-leader: #9c8669;
-  --color-cream: #e9dcc7;
-  --color-cream-soft: #cdbba0;
+  --color-flour: #f9f6f1;
+  --color-sorrell-100: #efe6da;
+  --color-sorrell-300: #e0cbae;
+  --color-sorrell: #c8a97e;
+  --color-sorrell-700: #8c7656;
+  --color-karaka: #1f160b;
+  --color-karaka-soft: #5a4e40;
+  --color-copper: #6b2a1a;
+  --color-copper-700: #4b1d12;
+  --color-copper-100: #ecdcd6;
 
-  --font-display: var(--font-zilla), "Rockwell", serif;
-  --font-body: var(--font-karla), system-ui, sans-serif;
+  --font-heading: var(--font-lora), Georgia, serif;
+  --font-body: var(--font-manrope), system-ui, sans-serif;
 }
 
 @layer base {
   html {
-    background: var(--color-kraft);
-    color: var(--color-ink);
+    background: var(--color-flour);
+    color: var(--color-karaka);
     font-family: var(--font-body);
     font-size: 17px;
-    line-height: 1.55;
+    line-height: 1.6;
     -webkit-text-size-adjust: 100%;
   }
   body {
     margin: 0;
   }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+  }
   a {
     color: inherit;
     text-underline-offset: 3px;
   }
-  /* Hover thickens the underline; stamp red stays reserved for the live state on paper. */
   a:hover {
     text-decoration-thickness: 2px;
   }
   :focus-visible {
-    outline: 3px solid var(--color-stamp);
+    outline: 3px solid var(--color-copper);
     outline-offset: 3px;
-    border-radius: 4px;
+    border-radius: 6px;
   }
   ::selection {
-    background: var(--color-stamp);
-    color: var(--color-paper);
+    background: var(--color-copper);
+    color: var(--color-flour);
+  }
+}
+
+/* The page width and side gutter every section uses. */
+@utility shell {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1240px;
+  padding-inline: clamp(16px, 4vw, 32px);
+}
+
+/* Small caps label above a heading or on a tag: Manrope 12–13px semibold, tracked. */
+@utility eyebrow {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Pill buttons. Pair `btn` with one of the three fills. */
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 150ms, color 150ms, border-color 150ms;
+}
+@utility btn-copper {
+  background: var(--color-copper);
+  color: var(--color-sorrell-100);
+  &:hover {
+    background: var(--color-copper-700);
+  }
+}
+@utility btn-outline {
+  border: 1.5px solid currentColor;
+  &:hover {
+    background: color-mix(in srgb, currentColor 10%, transparent);
+  }
+}
+@utility btn-dark {
+  background: var(--color-karaka);
+  color: var(--color-sorrell);
+  &:hover {
+    background: var(--color-copper-700);
+  }
+}
+
+/* A text link with an arrow, e.g. "Full menu and allergens →". */
+@utility arrow-link {
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  &::after {
+    content: " →";
+  }
+  &:hover {
+    text-decoration: underline;
   }
 }

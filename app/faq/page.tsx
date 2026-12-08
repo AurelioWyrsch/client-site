@@ -36,15 +36,13 @@ const QUESTIONS = [
 
 export default function FaqPage() {
   return (
-    <div className="mx-auto max-w-[920px] px-[clamp(16px,4vw,32px)] py-[clamp(40px,7vw,64px)]">
-      <h1 className="m-0 font-display text-[clamp(44px,8vw,80px)] leading-[0.95] font-bold tracking-[-0.02em] uppercase">
-        Questions
-      </h1>
-      <dl className="m-0 mt-10 flex flex-col gap-4">
+    <div className="shell max-w-[920px] py-[clamp(40px,7vw,72px)]">
+      <h1 className="m-0 text-[clamp(48px,8vw,88px)] leading-none font-semibold tracking-[-0.02em]">Questions</h1>
+      <dl className="m-0 mt-10 border-b border-karaka/15">
         {QUESTIONS.map((item) => (
-          <div key={item.question} className="rounded bg-paper p-[clamp(20px,4vw,28px)]">
-            <dt className="font-display text-xl leading-tight font-bold">{item.question}</dt>
-            <dd className="m-0 mt-2 max-w-[65ch]">{item.answer}</dd>
+          <div key={item.question} className="border-t border-karaka/15 py-6">
+            <dt className="font-heading text-[22px] leading-snug font-semibold">{item.question}</dt>
+            <dd className="m-0 mt-2 max-w-[65ch] text-karaka-soft">{item.answer}</dd>
           </div>
         ))}
       </dl>
