@@ -30,7 +30,7 @@ const MENU: { category: string; intro: string; photo: string; src?: string; posi
     photo: "A tray of Butter Gipfeli, fresh out of the oven",
     src: "/images/butter-gipfeli-tray.jpg",
     items: [
-      { name: "Butter Gipfeli", description: "The Swiss croisant, made with butter", price: "1.80", allergens: "gluten, milk, egg" },
+      { name: "Butter Gipfeli", description: "The Swiss croissant, made with butter", price: "1.80", allergens: "gluten, milk, egg" },
       { name: "Nussgipfel", description: "Pastry crescent filled with hazelnuts", price: "2.60", allergens: "gluten, milk, egg, nuts" },
       { name: "Schoggiweggli", description: "Soft milk roll with chocolate pieces", price: "2.20", allergens: "gluten, milk, egg, soy" },
       { name: "Apfeltasche", description: "Puff pastry turnover with apple", price: "3.20", allergens: "gluten, milk" },
