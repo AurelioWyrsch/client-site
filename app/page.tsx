@@ -14,7 +14,8 @@ const FRESH_TODAY = [
 const FROM_THE_COUNTER = [
   {
     title: "Bread",
-    photo: "Butterzopf and Ruchbrot on the bread shelf",
+    photo: "A basket of fresh bread and rolls",
+    src: "/images/bread-basket.jpg",
     items: [
       { name: "Butterzopf, 500 g", note: "Braided butter bread, grandfather Ernst's recipe", price: "6.40" },
       { name: "Ruchbrot", note: "Dark farmhouse loaf", price: "4.90" },
@@ -32,7 +33,8 @@ const FROM_THE_COUNTER = [
   },
   {
     title: "Café",
-    photo: "A cappuccino and a Gipfeli on a café table",
+    photo: "A cappuccino on a wooden café table",
+    src: "/images/cappuccino-wooden-table.jpg",
     items: [
       { name: "Café crème", note: "", price: "4.20" },
       { name: "Cappuccino", note: "", price: "4.80" },
@@ -63,8 +65,9 @@ export default async function Home() {
     <>
       <section aria-labelledby="home-title" className="relative isolate">
         <div className="absolute inset-x-0 top-0 -z-10 h-[clamp(460px,78vh,720px)] min-[1000px]:h-full">
-          <Photo alt="Butter Gipfeli on a baking tray, out of the oven at 5:30" className="h-full" priority />
+          <Photo alt="Butter Gipfeli on a baking tray, out of the oven at 5:30" src="/images/butter-gipfeli-tray.jpg" className="h-full" priority />
           <div aria-hidden="true" className="absolute inset-0 bg-linear-to-t from-karaka/90 via-karaka/40 to-karaka/0" />
+          <div aria-hidden="true" className="absolute inset-0 bg-linear-to-r from-karaka/45 to-karaka/0 to-60%" />
         </div>
         <div className="shell grid gap-8 pb-10 min-[1000px]:min-h-[clamp(600px,82vh,780px)] min-[1000px]:grid-cols-[minmax(0,1fr)_400px] min-[1000px]:items-end min-[1000px]:gap-12 min-[1000px]:pb-14">
           <div className="flex min-h-[clamp(460px,78vh,720px)] flex-col justify-end pb-8 text-flour min-[1000px]:min-h-0 min-[1000px]:pb-2">
@@ -148,7 +151,7 @@ export default async function Home() {
         <div className="mt-[clamp(28px,4vw,44px)] grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-x-8 gap-y-12">
           {FROM_THE_COUNTER.map((group) => (
             <div key={group.title}>
-              <Photo alt={group.photo} className="aspect-[4/3] rounded-[24px]" sizes="(min-width: 1000px) 33vw, 100vw" />
+              <Photo alt={group.photo} src={group.src} className="aspect-[4/3] rounded-[24px]" sizes="(min-width: 1000px) 33vw, 100vw" />
               <h3 className="m-0 mt-6 mb-3 text-[26px] leading-tight font-semibold">{group.title}</h3>
               <ul className="m-0 list-none p-0">
                 {group.items.map((item) => (
@@ -179,7 +182,8 @@ export default async function Home() {
             </Link>
           </div>
           <Photo
-            alt="Lea Amrein braiding Zopf at the bakery table"
+            alt="Fresh loaves in a paper bag"
+            src="/images/loaves-paper-bag.jpg"
             className="aspect-[4/3] rounded-[24px]"
             sizes="(min-width: 860px) 50vw, 100vw"
           />

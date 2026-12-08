@@ -9,11 +9,12 @@ export const metadata: Metadata = {
 
 type MenuItem = { name: string; description: string; price: string; allergens: string };
 
-const MENU: { category: string; intro: string; photo: string; items: MenuItem[] }[] = [
+const MENU: { category: string; intro: string; photo: string; src?: string; position?: string; items: MenuItem[] }[] = [
   {
     category: "Bread",
     intro: "Baked every morning from four. What is left at closing goes to the Sonnenberg food bank.",
-    photo: "Loaves of Ruchbrot and sourdough cooling on a rack",
+    photo: "Fresh loaves and rolls in a paper bag",
+    src: "/images/loaves-paper-bag.jpg",
     items: [
       { name: "Butterzopf, 500 g", description: "Braided butter bread, the Sunday classic", price: "6.40", allergens: "gluten, milk, egg" },
       { name: "Butterzopf, 1 kg", description: "For big Sunday breakfasts", price: "11.80", allergens: "gluten, milk, egg" },
@@ -26,7 +27,8 @@ const MENU: { category: string; intro: string; photo: string; items: MenuItem[] 
   {
     category: "Pastries",
     intro: "Gipfeli and Nussgipfel are out of the oven by 5:30.",
-    photo: "A tray of Butter Gipfeli and Nussgipfel",
+    photo: "A tray of Butter Gipfeli, fresh out of the oven",
+    src: "/images/butter-gipfeli-tray.jpg",
     items: [
       { name: "Butter Gipfeli", description: "The Swiss croisant, made with butter", price: "1.80", allergens: "gluten, milk, egg" },
       { name: "Nussgipfel", description: "Pastry crescent filled with hazelnuts", price: "2.60", allergens: "gluten, milk, egg, nuts" },
@@ -48,7 +50,9 @@ const MENU: { category: string; intro: string; photo: string; items: MenuItem[] 
   {
     category: "Café",
     intro: "Served in the café until half an hour before closing.",
-    photo: "The Dorfplatz breakfast: Zopf, butter, jam and a coffee",
+    photo: "Cappuccinos on a café table",
+    src: "/images/cappuccinos-cafe-table.jpg",
+    position: "50% 72%",
     items: [
       { name: "Café crème", description: "", price: "4.20", allergens: "milk" },
       { name: "Cappuccino", description: "", price: "4.80", allergens: "milk" },
@@ -98,7 +102,7 @@ export default function MenuPage() {
               {section.category}
             </h2>
             <p className="m-0 mt-2 max-w-[44ch] text-karaka-soft">{section.intro}</p>
-            <Photo alt={section.photo} className="mt-6 aspect-[3/2] rounded-[24px]" sizes="(min-width: 900px) 40vw, 100vw" />
+            <Photo alt={section.photo} src={section.src} position={section.position} className="mt-6 aspect-[3/2] rounded-[24px]" sizes="(min-width: 900px) 40vw, 100vw" />
           </div>
           <ul className="m-0 grid list-none grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] content-start gap-x-8 p-0">
             {section.items.map((item) => (

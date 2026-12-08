@@ -31,7 +31,8 @@ export default function AboutPage() {
           </p>
         </div>
         <Photo
-          alt="The Amrein family in front of the bakery on the Dorfplatz"
+          alt="A baker dusting a fresh loaf with flour"
+          src="/images/baker-flouring-loaf.jpg"
           className="aspect-[4/5] rounded-[24px] min-[860px]:aspect-[5/6]"
           sizes="(min-width: 860px) 50vw, 100vw"
           priority
