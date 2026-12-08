@@ -3,7 +3,7 @@ export type OpeningRow = {
   days: string;
   /** Days this row covers: 0 = Sunday … 6 = Saturday. */
   weekdays: number[];
-  /** Opening time, e.g. "06:30–18:30". */
+  /** Opening time, e.g. "06:00–18:30". */
   hours: string;
 };
 
