@@ -11,6 +11,12 @@ const FRESH_TODAY = [
   { name: "Engadiner Nusstorte, slice", price: "4.80" },
 ];
 
+const REVIEWS = [
+  { name: "Anna M.", rating: 5, quote: "The best Butterzopf in the village, still warm on Sunday mornings." },
+  { name: "Marco R.", rating: 4, quote: "Great coffee and friendly service, only the Saturday queue is long." },
+  { name: "Lea K.", rating: 5, quote: "The Nusstorte tastes exactly like my grandmother's." },
+];
+
 const FROM_THE_COUNTER = [
   {
     title: "Bread",
@@ -138,6 +144,28 @@ export default async function Home() {
               Dorfplatz 3, 6099 Sonnenberg · <Link href="/contact" className="font-semibold text-copper">Directions</Link>
             </p>
           </aside>
+        </div>
+      </section>
+
+      <section aria-labelledby="reviews-title" className="bg-sorrell">
+        <div className="shell py-[clamp(56px,8vw,96px)]">
+          <h2 id="reviews-title" className="m-0 text-[clamp(36px,4.6vw,56px)] leading-[1.05] font-semibold tracking-[-0.02em]">
+            What our customers say
+          </h2>
+          <ul className="m-0 mt-[clamp(28px,4vw,44px)] grid list-none grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-6 p-0">
+            {REVIEWS.map((review) => (
+              <li key={review.name} className="flex flex-col gap-3 rounded-[24px] bg-flour p-6">
+                <p className="m-0 flex items-baseline justify-between gap-4">
+                  <span className="font-semibold">{review.name}</span>
+                  <span className="font-semibold tabular-nums">{review.rating}/5</span>
+                </p>
+                <blockquote className="m-0">
+                  <p className="m-0">“{review.quote}”</p>
+                </blockquote>
+              </li>
+            ))}
+          </ul>
+          <p className="m-0 mt-6 text-sm">Reviews from Google</p>
         </div>
       </section>
 
